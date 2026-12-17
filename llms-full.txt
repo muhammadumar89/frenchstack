@@ -1,0 +1,1712 @@
+# French Stack
+
+> French Stack is a sovereign AI deployment platform for France. It deploys open weight models, led by Mistral's, on hardware a French organisation holds, with Hyper Ontology, Hyper Pragma, Hyper Engram and Hyper Noesis above them. Our goal is to help French Sovereign AI win, in France and across Europe.
+
+
+---
+
+Source: https://frenchstack.ai/
+
+French Stack 
+
+# Helping French Sovereign AI win, in France and across Europe. 
+
+Open weight models, led by Mistral's, put to work inside French industry and public institutions. Sovereign for each organisation that runs them. 
+
+French open weights. Deployed inside your walls. Request a deployment See what we deploy Scroll to explore ↓ Deploy Mistral Large 4 Sovereignty Local AI Hyper Ontology 
+
+Deploy 
+
+### Deploying Open Weight Models Inside French Organisations ↗ 
+
+Frontier Model 
+
+### Mistral Large 4 on Hardware You Hold ↗ 
+
+Sovereignty 
+
+### French Sovereign AI, Owned End to End ↗ 
+
+Local AI 
+
+### Ministral 3, Running on One Machine ↗ 
+
+Hyper Ontology 
+
+### The Organisation, Written Down as Code ↗ §01 Sovereignty 
+
+## French organisations should own the AI that runs them. 
+
+Sovereignty in AI means the organisation holds every part of the system that decides for it. The models, the hardware, the records, the rules and the learning stay with it, in France and under French and European law. What French sovereign AI means 
+
+What sovereignty means in France 
+
+01 Hold 
+
+### Models, compute and data, in France 
+
+Open weight models the organisation holds and can inspect, served from hardware it owns, on premises or air gapped. 
+
+02 Govern 
+
+### Meaning and decisions, written by the organisation 
+
+The ontology is the organisation written down as code it owns. Agents act on its rules, and a named person approves every action that matters. 
+
+03 Keep 
+
+### Learning and talent, kept in the country 
+
+What the system learns stays with the organisation and improves its own models. Its own engineers build it and own it. 
+
+Hyper Anthologies · The platform for French open weights 
+
+- 
+
+### Hyper Pragma 
+
+Run French open weight models as governed agents, inside your perimeter /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the organisation down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep what your operation learns, and distill it into weights you own /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Open the weights you hold, and see the concepts your model judges with /0.4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/french-sovereign-ai/
+
+Sovereignty 
+
+# French sovereign AI. 
+
+French sovereign AI is AI a French organisation owns end to end. The models are open weight models it holds, led by Mistral's. They run on hardware in France, the records stay under French and European law, and what the system learns stays with the organisation. §01 In brief 
+
+## French sovereign AI, in plain answers. 
+
+French sovereign AI is AI a French organisation owns end to end. The models are open weight models it holds, led by Mistral's. They run on hardware in France, the records stay under French and European law, and what the system learns stays with the organisation. 
+
+### Why does France need sovereign AI? 
+
+Industry, energy, transport and public services hold records about citizens, networks and public money. With sovereign AI those records stay in France, the organisation depends on no foreign model service, and every decision is on its own record. 
+
+### How does a French organisation build sovereign AI? 
+
+It starts with one operation and one team. Our engineers write that operation down in Hyper Ontology with yours. Hyper Pragma agents run on it with a named person approving each action, and the whole system runs on open weight models inside the organisation's walls. 
+
+### Who deploys sovereign AI in France? 
+
+French Stack deploys open weight models, led by Mistral's, inside French industry and public institutions. Our goal is to help French Sovereign AI win, in France and across Europe. §02 The facts, dated 
+
+## French policy, read for an organisation. 
+
+Each fact below was read at its source and is linked. 
+
+- 
+
+6 February 2025 
+
+### A third stage of the national strategy 
+
+The government launched the third stage of the national strategy for artificial intelligence after an interministerial committee on AI. info.gouv.fr 
+
+- 
+
+9 February 2025 
+
+### 109 billion euros announced 
+
+The President of the Republic announced 109 billion euros of private investment in AI in France over the coming years. info.gouv.fr 
+
+- 
+
+21 May 2025 
+
+### An AI campus in the Paris region 
+
+At the Choose France summit, MGX, Bpifrance, Mistral and NVIDIA announced 8.5 billion euros for an AI campus in the Paris region. economie.gouv.fr 
+
+- 
+
+29 October 2026 
+
+### Mistral Large 4 weights published 
+
+Mistral published the weights of Mistral Large 4, a model its maker says was trained on European infrastructure. mistral.ai 
+
+Sources read on 17 December 2026. §03 The layers 
+
+## Who holds what, layer by layer. 
+
+A deployment is sovereign when every layer is held in France by the organisation. 
+
+Layer What it is Who holds it 
+
+Compute The servers and accelerators the models run on The organisation, or a data centre in France in its own name 
+
+Models Open weight models the organisation can inspect and swap The organisation, with the weights loaded in France 
+
+Data The records of the operation, under French and European law The organisation, inside its own perimeter 
+
+Ontology The organisation written down as code The organisation, in its own repository 
+
+Agents Software that drafts and acts on its rules Its own managers, by role 
+
+Memory What the system learns from decisions and corrections The organisation, never the vendor 
+
+Talent The engineers who build and change every layer The organisation's own engineers, in France §04 The models 
+
+## Mistral first, deployed where you are. 
+
+French Stack deploys Mistral's open weight models first, from the largest to the smallest. Mistral Large 4 Mistral Small 4 Ministral 3 Every model we deploy 
+
+Hyper Anthologies · The platform for French open weights 
+
+- 
+
+### Hyper Pragma 
+
+Run French open weight models as governed agents, inside your perimeter /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the organisation down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep what your operation learns, and distill it into weights you own /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Open the weights you hold, and see the concepts your model judges with /0.4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/fr/
+
+French Stack 
+
+# Aider l'IA souveraine française à gagner, en France et en Europe. 
+
+Des modèles à poids ouverts, Mistral en tête, mis au travail dans l'industrie et les institutions françaises. Souverains pour chaque organisation qui les exploite. 
+
+Poids ouverts français. Déployés entre vos murs. Demander un déploiement Voir ce que nous déployons Faire défiler ↓ Déployer Mistral Large 4 Souveraineté IA locale Hyper Ontology 
+
+Déployer 
+
+### Des modèles à poids ouverts, déployés entre vos murs ↗ 
+
+Modèle de pointe 
+
+### Mistral Large 4 sur du matériel que vous détenez ↗ 
+
+Souveraineté 
+
+### L'IA souveraine en France, de bout en bout ↗ 
+
+IA locale 
+
+### Ministral 3 sur une seule machine ↗ 
+
+Hyper Ontology 
+
+### L'organisation, écrite sous forme de code ↗ §01 Souveraineté 
+
+## Les organisations françaises doivent posséder l'IA qui les fait tourner. 
+
+La souveraineté en IA signifie que l'organisation détient chaque partie du système qui décide pour elle. Les modèles, le matériel, les données, les règles et l'apprentissage restent chez elle, en France et sous le droit français et européen. Ce que signifie l'IA souveraine en France 
+
+Ce que la souveraineté veut dire en France 
+
+01 Détenir 
+
+### Modèles, calcul et données, en France 
+
+Des modèles à poids ouverts que l'organisation détient et peut inspecter, servis depuis du matériel qu'elle possède, sur site ou isolé du réseau. 
+
+02 Gouverner 
+
+### Le sens et les décisions, écrits par l'organisation 
+
+L'ontologie est l'organisation écrite sous forme de code qu'elle possède. Les agents suivent ses règles et une personne nommée approuve chaque action importante. 
+
+03 Garder 
+
+### L'apprentissage et les talents, gardés dans le pays 
+
+Ce que le système apprend reste dans l'organisation et améliore ses propres modèles. Ses ingénieurs le construisent et le possèdent. 
+
+Hyper Anthologies · La plateforme des poids ouverts français 
+
+- 
+
+### Hyper Pragma 
+
+Faire travailler des modèles à poids ouverts comme agents gouvernés, dans votre périmètre /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Écrire l'organisation une seule fois, en sens et en règles que chaque modèle lit /0.2 
+
+- 
+
+### Hyper Engram 
+
+Garder ce que votre activité apprend, et le distiller en poids que vous possédez /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Ouvrir les poids que vous détenez, et voir les concepts avec lesquels votre modèle juge /0.4 
+
+Commencer ici 
+
+## Apportez une opération et une équipe. 
+
+Commencez par un déploiement guidé sur vos propres données, entre vos propres murs, en France. Demander un déploiement Voir ce que nous déployons
+
+---
+
+Source: https://frenchstack.ai/ia-souveraine/
+
+Souveraineté 
+
+# L'IA souveraine en France. 
+
+L'IA souveraine en France est une IA qu'une organisation française possède de bout en bout. Les modèles sont des modèles à poids ouverts qu'elle détient, Mistral en tête. Ils tournent sur du matériel situé en France, les données restent sous le droit français et européen, et ce que le système apprend reste dans l'organisation. §01 En bref 
+
+## L'IA souveraine en France, en réponses simples. 
+
+L'IA souveraine en France est une IA qu'une organisation française possède de bout en bout. Les modèles sont des modèles à poids ouverts qu'elle détient, Mistral en tête. Ils tournent sur du matériel situé en France, les données restent sous le droit français et européen, et ce que le système apprend reste dans l'organisation. 
+
+### Pourquoi la France a besoin d'une IA souveraine ? 
+
+L'industrie, l'énergie, les transports et les services publics détiennent des données sur les citoyens, les réseaux et l'argent public. Avec une IA souveraine, ces données restent en France, l'organisation ne dépend d'aucun service de modèle étranger, et chaque décision est inscrite dans son propre registre. 
+
+### Comment une organisation française construit une IA souveraine ? 
+
+Elle commence par une opération et une équipe. Nos ingénieurs écrivent cette opération dans Hyper Ontology avec les siens. Des agents Hyper Pragma y travaillent avec une personne nommée qui approuve chaque action, et l'ensemble tourne sur des modèles à poids ouverts entre les murs de l'organisation. 
+
+### Qui déploie l'IA souveraine en France ? 
+
+French Stack déploie des modèles à poids ouverts, Mistral en tête, dans l'industrie et les institutions françaises. Notre objectif est d'aider l'IA souveraine française à gagner, en France et en Europe. §02 Les faits, datés 
+
+## La politique française, lue pour une organisation. 
+
+Chaque fait qui suit a été lu à sa source et renvoie vers elle. 
+
+- 
+
+6 février 2025 
+
+### Troisième étape de la stratégie nationale 
+
+Le Gouvernement lance la troisième étape de la stratégie nationale pour l'intelligence artificielle, à l'issue d'un comité interministériel de l'IA. info.gouv.fr 
+
+- 
+
+9 février 2025 
+
+### 109 milliards d'euros annoncés 
+
+Le président de la République annonce 109 milliards d'euros d'investissements privés dans l'IA en France au cours des prochaines années. info.gouv.fr 
+
+- 
+
+21 mai 2025 
+
+### Un campus IA en région parisienne 
+
+Au sommet Choose France, MGX, Bpifrance, Mistral et NVIDIA annoncent 8,5 milliards d'euros pour un campus IA en région parisienne. economie.gouv.fr 
+
+- 
+
+29 octobre 2026 
+
+### Les poids de Mistral Large 4 sont publiés 
+
+Mistral publie les poids de Mistral Large 4, un modèle entraîné sur une infrastructure européenne selon son éditeur. mistral.ai 
+
+Sources lues le 17 décembre 2026. §03 Les couches 
+
+## Qui détient quoi, couche par couche. 
+
+Un déploiement est souverain quand chaque couche est détenue en France par l'organisation. 
+
+Couche Ce que c'est Qui la détient 
+
+Calcul Les serveurs et accélérateurs sur lesquels tournent les modèles L'organisation, ou un centre de données en France à son nom 
+
+Modèles Des modèles à poids ouverts que l'organisation peut inspecter et remplacer L'organisation, avec les poids chargés en France 
+
+Données Les données de l'activité, sous le droit français et européen L'organisation, dans son périmètre 
+
+Ontologie L'organisation écrite sous forme de code L'organisation, dans son propre dépôt 
+
+Agents Des logiciels qui rédigent et agissent selon ses règles Ses responsables, par rôle 
+
+Mémoire Ce que le système apprend des décisions et des corrections L'organisation, jamais le fournisseur 
+
+Talents Les ingénieurs qui construisent et modifient chaque couche Les ingénieurs de l'organisation, en France §04 Les modèles 
+
+## Mistral en tête, déployé chez vous. 
+
+French Stack déploie d'abord les modèles à poids ouverts de Mistral, du plus grand au plus petit. Mistral Large 4 Mistral Small 4 Ministral 3 Tous les modèles que nous déployons 
+
+Hyper Anthologies · La plateforme des poids ouverts français 
+
+- 
+
+### Hyper Pragma 
+
+Faire travailler des modèles à poids ouverts comme agents gouvernés, dans votre périmètre /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Écrire l'organisation une seule fois, en sens et en règles que chaque modèle lit /0.2 
+
+- 
+
+### Hyper Engram 
+
+Garder ce que votre activité apprend, et le distiller en poids que vous possédez /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Ouvrir les poids que vous détenez, et voir les concepts avec lesquels votre modèle juge /0.4 
+
+Commencer ici 
+
+## Apportez une opération et une équipe. 
+
+Commencez par un déploiement guidé sur vos propres données, entre vos propres murs, en France. Demander un déploiement Voir ce que nous déployons
+
+---
+
+Source: https://frenchstack.ai/deploy/mistral-large-4/
+
+Deploy · Frontier model 
+
+# Mistral Large 4, deployed inside your walls. 
+
+Mistral Large 4 is the flagship open weight model from Mistral AI in France, built for instruction, reasoning and agentic work. Its weights were published on 29 October 2026, and its maker says it was trained on European infrastructure. §01 The model 
+
+## What Mistral Large 4 is, from its maker. 
+
+Every fact below is read from the maker's own page and linked. 
+
+### Maker and origin 
+
+Mistral AI. Origin: France. 
+
+### Size 
+
+About 1.05 trillion parameters in total, 52 billion active, and a context window of 1 million tokens. It reads text and images and works in more than 160 languages. 
+
+### Licence 
+
+Mistral Ecosystem Open Weight License. Read the licence in the repository you download; a business that sells model access as a service needs a separate licence from Mistral. 
+
+Read on 17 December 2026: Mistral's announcement §02 Hardware 
+
+## What it runs on. 
+
+A model of this size runs on a server node with several data centre GPUs. We size the node with you against the build you choose. §03 Environments 
+
+## Where we deploy it. 
+
+Three environments, all of them yours. The organisation chooses, and the weights never leave it. 
+
+### On premises 
+
+In your own server room, on servers you own. 
+
+### Air gapped 
+
+No network path out. Updates are carried in and checked by you. 
+
+### In country data centre 
+
+A hall in France, under a contract in your own name. §04 The deployment design 
+
+## The stack above Mistral Large 4. 
+
+A model alone runs nothing. This is how the four platforms of Hyper Anthologies sit on Mistral Large 4 inside your organisation. 
+
+### Hyper Ontology and Mistral Large 4 
+
+A context window of 1 million tokens is only useful if the model knows what it is reading. Hyper Ontology hands Large 4 the objects, the links and the legal actions first. 
+
+### Hyper Pragma and Mistral Large 4 
+
+Large 4 carries the long agentic work. With a context window of 1 million tokens and more than 160 languages, it reads a whole operation's records in one pass, in French or any working language, and Hyper Pragma routes each action it drafts to a named approver. 
+
+### Hyper Engram and Mistral Large 4 
+
+Every draft Large 4 writes and every correction a person makes is kept. That record is the teaching material for the model you will own. 
+
+### Hyper Noesis and Mistral Large 4 
+
+Large 4 ships under Mistral's own open weight licence, so read it first. Hyper Noesis works on the weights you hold and on any model Hyper Engram distills. Hyper Pragma Hyper Ontology Hyper Engram Hyper Noesis §05 Steps and timeline 
+
+## Ninety days, one operation. 
+
+We deploy as a managed engagement. Our engineers work inside your environment with yours. 
+
+- 
+
+Weeks 1 to 2 
+
+### Simulate 
+
+We model one operation in Hyper Praxis and agree the measure with you before anything is installed. 
+
+- 
+
+Weeks 2 to 4 
+
+### Install 
+
+We load Mistral Large 4 on hardware you hold and prove that no call leaves your boundary. 
+
+- 
+
+Weeks 3 to 6 
+
+### Write the ontology 
+
+Our engineers sit with yours and write the operation down in Hyper Ontology. 
+
+- 
+
+Weeks 6 to 12 
+
+### Run the agents 
+
+Hyper Pragma agents draft on Mistral Large 4. A named named person at the organisation approves every action that matters. 
+
+- 
+
+Day 90 
+
+### Measure and hand over 
+
+The operation is measured against its own baseline, and you hold everything that was built. §06 Indicative cost 
+
+## What you pay for, in public figures. 
+
+Open weights change the bill: you pay for hardware, power and the work, with no token meter on your own servers. 
+
+The weights are free to download under the maker's licence. The weights 
+
+Servers are quoted by your hardware vendor against the hardware above. Our fee is quoted for each deployment, for one operation at a time. §07 Run it locally 
+
+## The same stack, on one machine. 
+
+Mistral Large 4 is a data centre model. For a laptop, a desktop or a small site server, Ministral 3 runs beside it on the same ontology. §08 What you hold 
+
+## On the last day, it is all yours. 
+
+Nothing built from your operation belongs to a vendor. 
+
+The weights of Mistral Large 4, on your own hardware. 
+
+The ontology of the operation, as code in your own repository. 
+
+The agents, their rules and the record of every action. 
+
+The memory, and any weights distilled from it. 
+
+The means to inspect and correct what the model has learned. Request this deployment Every model we deploy 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/deploy/mistral-small-4/
+
+Deploy · Frontier model 
+
+# Mistral Small 4, deployed inside your walls. 
+
+Mistral Small 4 is an efficient open weight model from Mistral AI that unifies instruction, reasoning and coding in one model. §01 The model 
+
+## What Mistral Small 4 is, from its maker. 
+
+Every fact below is read from the maker's own page and linked. 
+
+### Maker and origin 
+
+Mistral AI. Origin: France. 
+
+### Size 
+
+119 billion parameters in total, 6.5 billion active. It reads text and images. 
+
+### Licence 
+
+Apache 2.0. 
+
+Read on 17 December 2026: Mistral's model catalogue §02 Hardware 
+
+## What it runs on. 
+
+Small 4 keeps a small active set, so it serves many requests from one server. We size the server with you against the build you choose. §03 Environments 
+
+## Where we deploy it. 
+
+Three environments, all of them yours. The organisation chooses, and the weights never leave it. 
+
+### On premises 
+
+In your own server room, on servers you own. 
+
+### Air gapped 
+
+No network path out. Updates are carried in and checked by you. 
+
+### In country data centre 
+
+A hall in France, under a contract in your own name. §04 The deployment design 
+
+## The stack above Mistral Small 4. 
+
+A model alone runs nothing. This is how the four platforms of Hyper Anthologies sit on Mistral Small 4 inside your organisation. 
+
+### Hyper Ontology and Mistral Small 4 
+
+Small 4 reads images as well as text. Each picture arrives tied to the object it shows: the asset, the site, the work order. 
+
+### Hyper Pragma and Mistral Small 4 
+
+Small 4 unifies instruction, reasoning and coding in one model, so Hyper Pragma runs most everyday agents on it and keeps the largest model for the hardest work. 
+
+### Hyper Engram and Mistral Small 4 
+
+Corrections made on everyday work are the densest signal you have. Hyper Engram keeps every one of them. 
+
+### Hyper Noesis and Mistral Small 4 
+
+Small 4 ships under Apache 2.0 with open weights, so nothing stands between Hyper Noesis and the model. Hyper Pragma Hyper Ontology Hyper Engram Hyper Noesis §05 Steps and timeline 
+
+## Ninety days, one operation. 
+
+We deploy as a managed engagement. Our engineers work inside your environment with yours. 
+
+- 
+
+Weeks 1 to 2 
+
+### Simulate 
+
+We model one operation in Hyper Praxis and agree the measure with you before anything is installed. 
+
+- 
+
+Weeks 2 to 4 
+
+### Install 
+
+We load Mistral Small 4 on hardware you hold and prove that no call leaves your boundary. 
+
+- 
+
+Weeks 3 to 6 
+
+### Write the ontology 
+
+Our engineers sit with yours and write the operation down in Hyper Ontology. 
+
+- 
+
+Weeks 6 to 12 
+
+### Run the agents 
+
+Hyper Pragma agents draft on Mistral Small 4. A named named person at the organisation approves every action that matters. 
+
+- 
+
+Day 90 
+
+### Measure and hand over 
+
+The operation is measured against its own baseline, and you hold everything that was built. §06 Indicative cost 
+
+## What you pay for, in public figures. 
+
+Open weights change the bill: you pay for hardware, power and the work, with no token meter on your own servers. 
+
+The weights are free of charge under Apache 2.0. The weights 
+
+Servers are quoted by your hardware vendor against the hardware above. Our fee is quoted for each deployment, for one operation at a time. §07 Run it locally 
+
+## The same stack, on one machine. 
+
+Mistral Small 4 runs in a server room. For one machine at a site, Ministral 3 runs beside it on the same ontology. §08 What you hold 
+
+## On the last day, it is all yours. 
+
+Nothing built from your operation belongs to a vendor. 
+
+The weights of Mistral Small 4, on your own hardware. 
+
+The ontology of the operation, as code in your own repository. 
+
+The agents, their rules and the record of every action. 
+
+The memory, and any weights distilled from it. 
+
+The means to inspect and correct what the model has learned. Request this deployment Every model we deploy 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/deploy/ministral-3/
+
+Deploy · Local model 
+
+# Ministral 3, deployed inside your walls. 
+
+Ministral 3 is Mistral AI's family of compact open weight models for edge devices, in three sizes, with image understanding. §01 The model 
+
+## What Ministral 3 is, from its maker. 
+
+Every fact below is read from the maker's own page and linked. 
+
+### Maker and origin 
+
+Mistral AI. Origin: France. 
+
+### Size 
+
+Three sizes: 3 billion, 8 billion and 14 billion parameters. It reads text and images. 
+
+### Licence 
+
+Apache 2.0. 
+
+Read on 17 December 2026: Mistral's model catalogue §02 Hardware 
+
+## What it runs on. 
+
+Built for edge devices and single machines. The smallest size suits a device at the site; the largest suits a workstation. §03 Environments 
+
+## Where we deploy it. 
+
+Three environments, all of them yours. The organisation chooses, and the weights never leave it. 
+
+### On premises 
+
+In your own server room, on servers you own. 
+
+### Air gapped 
+
+No network path out. Updates are carried in and checked by you. 
+
+### In country data centre 
+
+A hall in France, under a contract in your own name. §04 The deployment design 
+
+## The stack above Ministral 3. 
+
+A model alone runs nothing. This is how the four platforms of Hyper Anthologies sit on Ministral 3 inside your organisation. 
+
+### Hyper Ontology and Ministral 3 
+
+A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly. 
+
+### Hyper Pragma and Ministral 3 
+
+Ministral 3 is built for edge devices, so Hyper Pragma places an agent at the site itself: a depot, a plant or a control room with no link out. 
+
+### Hyper Engram and Ministral 3 
+
+The judgment gathered from larger models is distilled into a small model such as Ministral 3, so a site keeps its expertise on one machine. 
+
+### Hyper Noesis and Ministral 3 
+
+Ministral 3 ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand. Hyper Pragma Hyper Ontology Hyper Engram Hyper Noesis §05 Steps and timeline 
+
+## Ninety days, one operation. 
+
+We deploy as a managed engagement. Our engineers work inside your environment with yours. 
+
+- 
+
+Weeks 1 to 2 
+
+### Simulate 
+
+We model one operation in Hyper Praxis and agree the measure with you before anything is installed. 
+
+- 
+
+Weeks 2 to 4 
+
+### Install 
+
+We load Ministral 3 on hardware you hold and prove that no call leaves your boundary. 
+
+- 
+
+Weeks 3 to 6 
+
+### Write the ontology 
+
+Our engineers sit with yours and write the operation down in Hyper Ontology. 
+
+- 
+
+Weeks 6 to 12 
+
+### Run the agents 
+
+Hyper Pragma agents draft on Ministral 3. A named named person at the organisation approves every action that matters. 
+
+- 
+
+Day 90 
+
+### Measure and hand over 
+
+The operation is measured against its own baseline, and you hold everything that was built. §06 Indicative cost 
+
+## What you pay for, in public figures. 
+
+Open weights change the bill: you pay for hardware, power and the work, with no token meter on your own servers. 
+
+The weights are free of charge under Apache 2.0. The weights 
+
+Servers are quoted by your hardware vendor against the hardware above. Our fee is quoted for each deployment, for one operation at a time. §07 Run it locally 
+
+## The same stack, on one machine. 
+
+Ministral 3 is the local track: one machine, no cloud, no network path out. §08 What you hold 
+
+## On the last day, it is all yours. 
+
+Nothing built from your operation belongs to a vendor. 
+
+The weights of Ministral 3, on your own hardware. 
+
+The ontology of the operation, as code in your own repository. 
+
+The agents, their rules and the record of every action. 
+
+The memory, and any weights distilled from it. 
+
+The means to inspect and correct what the model has learned. Request this deployment Every model we deploy 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/deploy/
+
+Deploy 
+
+# We deploy open weight models inside French organisations. 
+
+French Stack deploys frontier and local open weight models on hardware an organisation holds in France, with the ontology, the agents, the memory and the inspection above them. Mistral's models come first. §01 Models we deploy 
+
+## Pick the model. We deploy it where you are. 
+
+Each model has its own page: the hardware, the environments, the stack above it, the steps and the cost. 
+
+Model Maker Origin Track Runs on Released 
+
+Mistral Large 4 Mistral AI France Frontier A server node with several data centre GPUs 29 October 2026 
+
+Mistral Small 4 Mistral AI France Frontier One server, sized with you March 2026 
+
+Ministral 3 Mistral AI France Local One machine at the site December 2025 
+
+Mistral's open weight models come first on French Stack. Other European and American models are added where they fit. Facts read on 17 December 2026. The release record §02 Where it runs 
+
+## Compute in France, in your own name. 
+
+A deployment runs on hardware the organisation holds. These are the public facts about compute in France. 
+
+### Sites ready for data centres 
+
+The government identified 35 ready to use sites for data centres in February 2025, and 28 more by May 2025. economie.gouv.fr 
+
+### An AI campus in the Paris region 
+
+In May 2025 MGX, Bpifrance, Mistral and NVIDIA announced 8.5 billion euros for an open AI campus in the Paris region, with data centres and high performance computing. economie.gouv.fr 
+
+### On premises 
+
+In your own server room, on servers you own. 
+
+### Air gapped 
+
+No network path out. Updates are carried in and checked by you. 
+
+### In country data centre 
+
+A hall in France, under a contract in your own name. 
+
+Hyper Anthologies · The platform for French open weights 
+
+- 
+
+### Hyper Pragma 
+
+Run French open weight models as governed agents, inside your perimeter /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the organisation down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep what your operation learns, and distill it into weights you own /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Open the weights you hold, and see the concepts your model judges with /0.4 §03 How we work 
+
+## A managed deployment, inside your environment. 
+
+Our engineers work beside yours for ninety days on one operation. At the end you hold the weights, the ontology, the agents, the memory and the means to inspect them. Request a deployment The release record 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/deploy/releases/
+
+Deploy · Release record 
+
+# Every model, dated. 
+
+When a new open weight model ships, French Stack reads the maker's page, works out how to deploy it, and adds it here. 
+
+Added Model Maker Maker's release Source 
+
+17 December 2026 Mistral Large 4 Mistral AI 29 October 2026 Mistral's announcement 
+
+17 December 2026 Mistral Small 4 Mistral AI March 2026 Mistral's model catalogue 
+
+17 December 2026 Ministral 3 Mistral AI December 2025 Mistral's model catalogue 
+
+A model is added once its maker has published the weights and a model card. 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/hyper-pragma/
+
+French Stack · Hyper Anthologies · The Agentic Layer 
+
+# Hyper Pragma. 
+
+Run French open weight models as governed agents, inside your perimeter. 
+
+- How it works 
+
+- The model stack 
+
+- Built on your ontology 
+
+- The mission 
+
+- Request a deployment → Hyper { Pragma } Request a deployment 
+
+## Agents on French open weights. Governed by your rules, inside your perimeter, better after every run. 
+
+Hyper Pragma turns the context of your operation into governed action. Agents run inside your boundary, on weights you hold, and a named person approves every action that matters. 
+
+How it works 
+
+## Agents that run the operation, and learn from every run. 
+
+Hyper Pragma puts Mistral Large 4 to work as agents that read your ontology, take governed actions and get better after every run. 
+
+- A 
+
+Before it acts, the agent reads the ontology: what each object means, and which actions it may take. 
+
+- B 
+
+It checks what already exists, so it never does the same work twice. 
+
+- C 
+
+It drafts through the ontology's own actions, cites the records, and leaves the decision to the maintenance manager. 
+
+Illustrative screen. Operation shown: rail maintenance window. 
+
+The model stack 
+
+## How French open weight models fit Hyper Pragma. 
+
+Each model we deploy is served differently, because each one is different. This is the deployment design for the models on French Stack today. 
+
+- 
+
+Frontier model 
+
+### Mistral Large 4 
+
+A server node with several data centre GPUs 
+
+Large 4 carries the long agentic work. With a context window of 1 million tokens and more than 160 languages, it reads a whole operation's records in one pass, in French or any working language, and Hyper Pragma routes each action it drafts to a named approver. 
+
+- 
+
+Frontier model 
+
+### Mistral Small 4 
+
+One server, sized with you 
+
+Small 4 unifies instruction, reasoning and coding in one model, so Hyper Pragma runs most everyday agents on it and keeps the largest model for the hardest work. 
+
+- 
+
+Local model 
+
+### Ministral 3 
+
+One machine at the site 
+
+Ministral 3 is built for edge devices, so Hyper Pragma places an agent at the site itself: a depot, a plant or a control room with no link out. 
+
+Every model we deploy 
+
+/0.1 
+
+### Built on your ontology 
+
+- A 
+
+An agent never guesses what a record means. It reads the ontology first: every object, every link and the actions your operation allows. 
+
+- B 
+
+The rules travel with the agent. Every agent carries the same rules, enforced on every run. 
+
+/0.2 
+
+### The right model for each job 
+
+- A 
+
+Mistral Large 4 takes the long reasoning in the data centre. Ministral 3 runs on one machine at the site. 
+
+- B 
+
+Hyper Pragma routes each job to the model that fits it. Swap a model and the context, the memory and the rules stay. 
+
+/0.3 
+
+### A fleet on a schedule 
+
+- A 
+
+Each agent has one job: watch, triage, gather evidence, maintain, audit. 
+
+- B 
+
+They run on their own schedule, inside your walls, and every agent carries the same hard rules. 
+
+/0.4 
+
+### Better after every run 
+
+- A 
+
+After each run a judge grades the work against the workflow's own instructions, with a reason. 
+
+- B 
+
+The workflow writes a lesson from the grade and starts its next run with its best lessons. A person can stop any lesson. 
+
+The mission 
+
+## Helping French Sovereign AI win, in France and across Europe. 
+
+Hyper Pragma is one of the four platforms French Stack deploys toward it, on hardware the organisation holds in France. Request a deployment French Sovereign AI 
+
+Hyper Anthologies · The platform for French open weights 
+
+- 
+
+### Hyper Pragma 
+
+Run French open weight models as governed agents, inside your perimeter /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the organisation down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep what your operation learns, and distill it into weights you own /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Open the weights you hold, and see the concepts your model judges with /0.4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/hyper-ontology/
+
+French Stack · Hyper Anthologies · The Foundation Layer 
+
+# Hyper Ontology. 
+
+Write the organisation down once, in meaning and rules every model reads. 
+
+- How it works 
+
+- The model stack 
+
+- Semantics: what the operation means 
+
+- The mission 
+
+- Request a deployment → Hyper { Ontology } Request a deployment 
+
+## The organisation, written down once. In meaning and rules every model reads, held in France. 
+
+Hyper Ontology carries what your operation means and how it moves: every object, field and link with a meaning an agent can read, and only the actions that are legal right now under the rules you set. 
+
+How it works 
+
+## Write the operation down once. Every model reads it. 
+
+Hyper Ontology is the governed context every application and agent reads from and writes to: what the operation means, and which actions are legal right now. 
+
+- A 
+
+Semantics: every object, field and link is given a meaning an agent can read. 
+
+- B 
+
+Kinetics: the rules you set decide which actions are possible at each moment. 
+
+- C 
+
+Together they are the context Mistral Large 4 reads before it does anything inside your organisation. 
+
+Illustrative screen. Operation shown: rail maintenance window. 
+
+The model stack 
+
+## How French open weight models fit Hyper Ontology. 
+
+Each model we deploy is served differently, because each one is different. This is the deployment design for the models on French Stack today. 
+
+- 
+
+Frontier model 
+
+### Mistral Large 4 
+
+A server node with several data centre GPUs 
+
+A context window of 1 million tokens is only useful if the model knows what it is reading. Hyper Ontology hands Large 4 the objects, the links and the legal actions first. 
+
+- 
+
+Frontier model 
+
+### Mistral Small 4 
+
+One server, sized with you 
+
+Small 4 reads images as well as text. Each picture arrives tied to the object it shows: the asset, the site, the work order. 
+
+- 
+
+Local model 
+
+### Ministral 3 
+
+One machine at the site 
+
+A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly. 
+
+Every model we deploy 
+
+/0.1 
+
+### Semantics: what the operation means 
+
+- A 
+
+A record is only useful when everyone, person or agent, reads it the same way. 
+
+- B 
+
+Each object carries its meaning, its source system and the page or field it came from. 
+
+/0.2 
+
+### Kinetics: how the operation moves 
+
+- A 
+
+An action that is not legal right now cannot be taken, by a person or by an agent. 
+
+- B 
+
+The rules are yours, written once and enforced everywhere. 
+
+/0.3 
+
+### Ontology as Code 
+
+- A 
+
+The ontology is delivered as code in a repository you own. 
+
+- B 
+
+Your engineers read it, change it and review it like any other code. 
+
+/0.4 
+
+### Built with your engineers 
+
+- A 
+
+Aineko, our coding agent, drafts the ontology from a description of the operation. 
+
+- B 
+
+Your engineers sit beside ours, and they own what is built. 
+
+The mission 
+
+## Helping French Sovereign AI win, in France and across Europe. 
+
+Hyper Ontology is one of the four platforms French Stack deploys toward it, on hardware the organisation holds in France. Request a deployment French Sovereign AI 
+
+Hyper Anthologies · The platform for French open weights 
+
+- 
+
+### Hyper Pragma 
+
+Run French open weight models as governed agents, inside your perimeter /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the organisation down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep what your operation learns, and distill it into weights you own /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Open the weights you hold, and see the concepts your model judges with /0.4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/hyper-engram/
+
+French Stack · Hyper Anthologies · The Memory Layer 
+
+# Hyper Engram. 
+
+Keep what your operation learns, and distill it into weights you own. 
+
+- How it works 
+
+- The model stack 
+
+- Every decision, on the record 
+
+- The mission 
+
+- Request a deployment → Hyper { Engram } Request a deployment 
+
+## Your organisation's judgment, kept in France. Every decision becomes memory, and memory becomes weights you own. 
+
+Hyper Engram keeps the decisions and the judgment created through the work, as memory that never leaves your boundary. When there is enough of it, that judgment is distilled into model weights you own. 
+
+How it works 
+
+## Every decision kept. Then turned into a model you own. 
+
+Hyper Engram records what your people and agents decide, keeps it inside your boundary, and distills it into weights that belong to you. 
+
+- A 
+
+Every draft, approval, change and rejection is kept, with who decided and why. 
+
+- B 
+
+The record never leaves your boundary, and no training data is exported. 
+
+- C 
+
+When there are enough decisions, they are distilled into a model that carries your own expertise. 
+
+Illustrative screen. Operation shown: rail maintenance window. 
+
+The model stack 
+
+## How French open weight models fit Hyper Engram. 
+
+Each model we deploy is served differently, because each one is different. This is the deployment design for the models on French Stack today. 
+
+- 
+
+Frontier model 
+
+### Mistral Large 4 
+
+A server node with several data centre GPUs 
+
+Every draft Large 4 writes and every correction a person makes is kept. That record is the teaching material for the model you will own. 
+
+- 
+
+Frontier model 
+
+### Mistral Small 4 
+
+One server, sized with you 
+
+Corrections made on everyday work are the densest signal you have. Hyper Engram keeps every one of them. 
+
+- 
+
+Local model 
+
+### Ministral 3 
+
+One machine at the site 
+
+The judgment gathered from larger models is distilled into a small model such as Ministral 3, so a site keeps its expertise on one machine. 
+
+Every model we deploy 
+
+/0.1 
+
+### Every decision, on the record 
+
+- A 
+
+Agents draft and people decide. Both sides of that exchange are kept. 
+
+- B 
+
+A correction by the maintenance manager is worth more than a thousand documents, so it is never lost. 
+
+/0.2 
+
+### Inside your boundary 
+
+- A 
+
+Memory builds up in your own environment, on storage you hold. 
+
+- B 
+
+Nothing learned from your operation leaves France. 
+
+/0.3 
+
+### From a frontier model to one you own 
+
+- A 
+
+Mistral Large 4 does the work first, and every correction is kept. 
+
+- B 
+
+That judgment is distilled into a small model such as Ministral 3, which runs on one machine. 
+
+/0.4 
+
+### Yours outright 
+
+- A 
+
+The decision archive and the distilled model are yours. 
+
+- B 
+
+They stay when a contract ends, and they move with you to the next model. 
+
+The mission 
+
+## Helping French Sovereign AI win, in France and across Europe. 
+
+Hyper Engram is one of the four platforms French Stack deploys toward it, on hardware the organisation holds in France. Request a deployment French Sovereign AI 
+
+Hyper Anthologies · The platform for French open weights 
+
+- 
+
+### Hyper Pragma 
+
+Run French open weight models as governed agents, inside your perimeter /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the organisation down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep what your operation learns, and distill it into weights you own /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Open the weights you hold, and see the concepts your model judges with /0.4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/hyper-noesis/
+
+French Stack · Hyper Anthologies · The Interpretability Layer 
+
+# Hyper Noesis. 
+
+Open the weights you hold, and see the concepts your model judges with. 
+
+- How it works 
+
+- The model stack 
+
+- Only possible on weights you hold 
+
+- The mission 
+
+- Request a deployment → Hyper { Noesis } Request a deployment 
+
+## A model you hold is a model you can read. Open the weights held in France and see what your model judges with. 
+
+Hyper Noesis makes the intelligence you own inspectable. It opens the model, surfaces the concepts it judges with, and watches them for drift. It is possible only because the weights are yours. 
+
+How it works 
+
+## Open the model. See what it judges with. 
+
+Hyper Noesis opens the weights you hold, surfaces the concepts the model uses, and watches them for drift. 
+
+- A 
+
+It opens a model you hold: the one Hyper Engram distilled, or an open weight model you run. 
+
+- B 
+
+It surfaces the concepts the model uses when it judges a case. 
+
+- C 
+
+It watches those concepts over time and tells you when one drifts. 
+
+Illustrative screen. Operation shown: rail maintenance window. 
+
+The model stack 
+
+## How French open weight models fit Hyper Noesis. 
+
+Each model we deploy is served differently, because each one is different. This is the deployment design for the models on French Stack today. 
+
+- 
+
+Frontier model 
+
+### Mistral Large 4 
+
+A server node with several data centre GPUs 
+
+Large 4 ships under Mistral's own open weight licence, so read it first. Hyper Noesis works on the weights you hold and on any model Hyper Engram distills. 
+
+- 
+
+Frontier model 
+
+### Mistral Small 4 
+
+One server, sized with you 
+
+Small 4 ships under Apache 2.0 with open weights, so nothing stands between Hyper Noesis and the model. 
+
+- 
+
+Local model 
+
+### Ministral 3 
+
+One machine at the site 
+
+Ministral 3 ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand. 
+
+Every model we deploy 
+
+/0.1 
+
+### Only possible on weights you hold 
+
+- A 
+
+A model behind someone else's service cannot be opened. 
+
+- B 
+
+Ministral 3 ships with open weights, so the model can be read as well as run. 
+
+/0.2 
+
+### Concepts, in plain words 
+
+- A 
+
+Each concept is named in the words of your own operation. 
+
+- B 
+
+Your engineers see which concepts fired on a case, and how strongly. 
+
+/0.3 
+
+### Drift, caught early 
+
+- A 
+
+A concept that shifts is a model that is changing its mind. 
+
+- B 
+
+Hyper Noesis flags the shift before it reaches a decision. 
+
+/0.4 
+
+### Correct it and carry it forward 
+
+- A 
+
+What you find goes back to Hyper Engram as a correction. 
+
+- B 
+
+The next distilled model carries the fix. 
+
+The mission 
+
+## Helping French Sovereign AI win, in France and across Europe. 
+
+Hyper Noesis is one of the four platforms French Stack deploys toward it, on hardware the organisation holds in France. Request a deployment French Sovereign AI 
+
+Hyper Anthologies · The platform for French open weights 
+
+- 
+
+### Hyper Pragma 
+
+Run French open weight models as governed agents, inside your perimeter /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the organisation down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep what your operation learns, and distill it into weights you own /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Open the weights you hold, and see the concepts your model judges with /0.4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/about/
+
+About 
+
+# Helping French Sovereign AI win, in France and across Europe. 
+
+French Stack is a sovereign AI deployment platform for France. It deploys open weight models, led by Mistral's, on hardware a French organisation holds, with Hyper Ontology, Hyper Pragma, Hyper Engram and Hyper Noesis above them. Our goal is to help French Sovereign AI win, in France and across Europe. §01 In brief 
+
+## French Stack, in plain answers. 
+
+French Stack is a sovereign AI deployment platform for France. It deploys open weight models, led by Mistral's, on hardware a French organisation holds, with Hyper Ontology, Hyper Pragma, Hyper Engram and Hyper Noesis above them. Our goal is to help French Sovereign AI win, in France and across Europe. 
+
+### What is French Stack? 
+
+French Stack is a sovereign AI deployment platform for France. It deploys open weight models, led by Mistral's, on hardware a French organisation holds, with Hyper Ontology, Hyper Pragma, Hyper Engram and Hyper Noesis above them. Our goal is to help French Sovereign AI win, in France and across Europe. 
+
+### Who is building French Stack? 
+
+French Stack is a fully owned subsidiary of CodeNinja. Its leadership is Muhammad Umar, Mukhtar Ahmad Baig, Adil Khalil and Ibrar Hussain. Its home is frenchstack.ai. 
+
+### What is French sovereign AI? 
+
+AI a French organisation holds, understands and improves. The models are open weight and run on hardware in France. The records stay under French and European law. The ontology, the rules agents act on and everything the system learns belong to the organisation. 
+
+### Is French Stack the French AI Stack? 
+
+Yes. French Stack is the French AI Stack: the platforms a French organisation holds to run open weight models on its own work. Both names mean the same company at frenchstack.ai. 
+
+French Stack is a fully owned subsidiary of CodeNinja. 
+
+Hyper Anthologies · The platform for French open weights 
+
+- 
+
+### Hyper Pragma 
+
+Run French open weight models as governed agents, inside your perimeter /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the organisation down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep what your operation learns, and distill it into weights you own /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Open the weights you hold, and see the concepts your model judges with /0.4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/contact/
+
+Talk to us 
+
+# Bring one operation and one team. 
+
+Tell us which operation you would start with. A person at French Stack reads every request. §01 Request a deployment 
+
+## One operation. Ninety days. 
+
+We reply by email and arrange a first session with your team.

@@ -1,0 +1,606 @@
+{
+ "domain": "frenchstack.ai",
+ "stack": "French Stack",
+ "alt_name": "French AI Stack",
+ "logo": [
+  "FRENCH",
+  "Stack"
+ ],
+ "mark": [
+  "#7FB2FF",
+  "#EF4135"
+ ],
+ "ga4": "",
+ "indexnow": "9c0246602e2d3a5a976a4eeee2c398c4",
+ "foot_line": "Sovereign AI for France. Open weight models, deployed inside your walls.",
+ "who": "organisation",
+ "place": "France",
+ "approver": "named person at the organisation",
+ "facts_read": "17 December 2026",
+ "page_tail": "in France",
+ "models_phrase": "French open weight models",
+ "video_alt": "France seen from the air",
+ "model_rule": "Mistral's open weight models come first on French Stack. Other European and American models are added where they fit.",
+ "hub_title": "Deploy Open Weight Models in France | French Stack",
+ "hub_desc": "French Stack deploys open weight models, led by Mistral's, on hardware a French organisation holds: the model, where it runs, the stack above it and the cost.",
+ "hub_h1": "We deploy open weight models inside French organisations.",
+ "hub_lead": "French Stack deploys frontier and local open weight models on hardware an organisation holds in France, with the ontology, the agents, the memory and the inspection above them. Mistral's models come first.",
+ "compute_h": "Compute in France, <em>in your own name.</em>",
+ "compute_lead": "A deployment runs on hardware the organisation holds. These are the public facts about compute in France.",
+ "compute": [
+  [
+   "Sites ready for data centres",
+   "The government identified 35 ready to use sites for data centres in February 2025, and 28 more by May 2025.",
+   "https://www.economie.gouv.fr/actualites/ia-des-investissements-records-annonces-lors-du-sommet-choose-france-2025",
+   "economie.gouv.fr"
+  ],
+  [
+   "An AI campus in the Paris region",
+   "In May 2025 MGX, Bpifrance, Mistral and NVIDIA announced 8.5 billion euros for an open AI campus in the Paris region, with data centres and high performance computing.",
+   "https://www.economie.gouv.fr/actualites/ia-des-investissements-records-annonces-lors-du-sommet-choose-france-2025",
+   "economie.gouv.fr"
+  ]
+ ],
+ "plat_label": {
+  "en": "The platform for French open weights",
+  "fr": "La plateforme des poids ouverts français"
+ },
+ "plat": {
+  "en": {
+   "pragma": "Run French open weight models as governed agents, inside your perimeter",
+   "ontology": "Write the organisation down once, in meaning and rules every model reads",
+   "engram": "Keep what your operation learns, and distill it into weights you own",
+   "noesis": "Open the weights you hold, and see the concepts your model judges with"
+  },
+  "fr": {
+   "pragma": "Faire travailler des modèles à poids ouverts comme agents gouvernés, dans votre périmètre",
+   "ontology": "Écrire l'organisation une seule fois, en sens et en règles que chaque modèle lit",
+   "engram": "Garder ce que votre activité apprend, et le distiller en poids que vous possédez",
+   "noesis": "Ouvrir les poids que vous détenez, et voir les concepts avec lesquels votre modèle juge"
+  }
+ },
+ "featured": {
+  "en": [
+   [
+    "Deploy",
+    "Deploy",
+    "Deploying Open Weight Models Inside French Organisations",
+    "/deploy/"
+   ],
+   [
+    "Mistral Large 4",
+    "Frontier Model",
+    "Mistral Large 4 on Hardware You Hold",
+    "/deploy/mistral-large-4/"
+   ],
+   [
+    "Sovereignty",
+    "Sovereignty",
+    "French Sovereign AI, Owned End to End",
+    "/french-sovereign-ai/"
+   ],
+   [
+    "Local AI",
+    "Local AI",
+    "Ministral 3, Running on One Machine",
+    "/deploy/ministral-3/"
+   ],
+   [
+    "Hyper Ontology",
+    "Hyper Ontology",
+    "The Organisation, Written Down as Code",
+    "/hyper-ontology/"
+   ]
+  ],
+  "fr": [
+   [
+    "Déployer",
+    "Déployer",
+    "Des modèles à poids ouverts, déployés entre vos murs",
+    "/deploy/"
+   ],
+   [
+    "Mistral Large 4",
+    "Modèle de pointe",
+    "Mistral Large 4 sur du matériel que vous détenez",
+    "/deploy/mistral-large-4/"
+   ],
+   [
+    "Souveraineté",
+    "Souveraineté",
+    "L'IA souveraine en France, de bout en bout",
+    "/ia-souveraine/"
+   ],
+   [
+    "IA locale",
+    "IA locale",
+    "Ministral 3 sur une seule machine",
+    "/deploy/ministral-3/"
+   ],
+   [
+    "Hyper Ontology",
+    "Hyper Ontology",
+    "L'organisation, écrite sous forme de code",
+    "/hyper-ontology/"
+   ]
+  ]
+ },
+ "cta": {
+  "en": [
+   "Start here",
+   "Bring one operation and one team.",
+   "Start with a guided deployment on your own data, inside your own walls, in France.",
+   "Request a deployment",
+   "See what we deploy"
+  ],
+  "fr": [
+   "Commencer ici",
+   "Apportez une opération et une équipe.",
+   "Commencez par un déploiement guidé sur vos propres données, entre vos propres murs, en France.",
+   "Demander un déploiement",
+   "Voir ce que nous déployons"
+  ]
+ },
+ "home": {
+  "en": {
+   "path": "/",
+   "title": "French Stack | The French AI Stack, Helping Sovereign AI Win",
+   "desc": "French Stack deploys open weight models, led by Mistral's, on hardware a French organisation holds, with the ontology, agents and memory above them.",
+   "h1": "Helping French Sovereign AI win, in France and across Europe.",
+   "sub": "Open weight models, led by Mistral's, put to work inside French industry and public institutions. Sovereign for each organisation that runs them.",
+   "tagline": "French open weights. Deployed inside your walls.",
+   "b1": "Request a deployment",
+   "b2": "See what we deploy",
+   "scroll": "Scroll to explore",
+   "sov_label": "Sovereignty",
+   "sov_h": "French organisations should own <em>the AI that runs them.</em>",
+   "sov_p": "Sovereignty in AI means the organisation holds every part of the system that decides for it. The models, the hardware, the records, the rules and the learning stay with it, in France and under French and European law.",
+   "sov_link": [
+    "/french-sovereign-ai/",
+    "What French sovereign AI means"
+   ],
+   "three_label": "What sovereignty means in France",
+   "three": [
+    [
+     "Hold",
+     "Models, compute and data, in France",
+     "Open weight models the organisation holds and can inspect, served from hardware it owns, on premises or air gapped."
+    ],
+    [
+     "Govern",
+     "Meaning and decisions, written by the organisation",
+     "The ontology is the organisation written down as code it owns. Agents act on its rules, and a named person approves every action that matters."
+    ],
+    [
+     "Keep",
+     "Learning and talent, kept in the country",
+     "What the system learns stays with the organisation and improves its own models. Its own engineers build it and own it."
+    ]
+   ]
+  },
+  "fr": {
+   "path": "/fr/",
+   "title": "French Stack | L'IA souveraine française, déployée chez vous",
+   "desc": "French Stack déploie des modèles à poids ouverts, Mistral en tête, sur du matériel que votre organisation détient en France.",
+   "h1": "Aider l'IA souveraine française à gagner, en France et en Europe.",
+   "sub": "Des modèles à poids ouverts, Mistral en tête, mis au travail dans l'industrie et les institutions françaises. Souverains pour chaque organisation qui les exploite.",
+   "tagline": "Poids ouverts français. Déployés entre vos murs.",
+   "b1": "Demander un déploiement",
+   "b2": "Voir ce que nous déployons",
+   "scroll": "Faire défiler",
+   "sov_label": "Souveraineté",
+   "sov_h": "Les organisations françaises doivent posséder <em>l'IA qui les fait tourner.</em>",
+   "sov_p": "La souveraineté en IA signifie que l'organisation détient chaque partie du système qui décide pour elle. Les modèles, le matériel, les données, les règles et l'apprentissage restent chez elle, en France et sous le droit français et européen.",
+   "sov_link": [
+    "/ia-souveraine/",
+    "Ce que signifie l'IA souveraine en France"
+   ],
+   "three_label": "Ce que la souveraineté veut dire en France",
+   "three": [
+    [
+     "Détenir",
+     "Modèles, calcul et données, en France",
+     "Des modèles à poids ouverts que l'organisation détient et peut inspecter, servis depuis du matériel qu'elle possède, sur site ou isolé du réseau."
+    ],
+    [
+     "Gouverner",
+     "Le sens et les décisions, écrits par l'organisation",
+     "L'ontologie est l'organisation écrite sous forme de code qu'elle possède. Les agents suivent ses règles et une personne nommée approuve chaque action importante."
+    ],
+    [
+     "Garder",
+     "L'apprentissage et les talents, gardés dans le pays",
+     "Ce que le système apprend reste dans l'organisation et améliore ses propres modèles. Ses ingénieurs le construisent et le possèdent."
+    ]
+   ]
+  }
+ },
+ "sov": {
+  "path": "/french-sovereign-ai/",
+  "nav": "French Sovereign AI",
+  "title": "French Sovereign AI | French Stack",
+  "desc": "French sovereign AI: open weight models an organisation holds, led by Mistral's, on hardware in France, under French and European law, with dated public facts.",
+  "kicker": "Sovereignty",
+  "h1": "French sovereign AI.",
+  "l1": "In brief",
+  "h_answers": "French sovereign AI, <em>in plain answers.</em>",
+  "qa": [
+   [
+    "What is French sovereign AI?",
+    "French sovereign AI is AI a French organisation owns end to end. The models are open weight models it holds, led by Mistral's. They run on hardware in France, the records stay under French and European law, and what the system learns stays with the organisation."
+   ],
+   [
+    "Why does France need sovereign AI?",
+    "Industry, energy, transport and public services hold records about citizens, networks and public money. With sovereign AI those records stay in France, the organisation depends on no foreign model service, and every decision is on its own record."
+   ],
+   [
+    "How does a French organisation build sovereign AI?",
+    "It starts with one operation and one team. Our engineers write that operation down in Hyper Ontology with yours. Hyper Pragma agents run on it with a named person approving each action, and the whole system runs on open weight models inside the organisation's walls."
+   ],
+   [
+    "Who deploys sovereign AI in France?",
+    "French Stack deploys open weight models, led by Mistral's, inside French industry and public institutions. Our goal is to help French Sovereign AI win, in France and across Europe."
+   ]
+  ],
+  "l2": "The facts, dated",
+  "h_facts": "French policy, <em>read for an organisation.</em>",
+  "facts_lead": "Each fact below was read at its source and is linked.",
+  "facts": [
+   [
+    "6 February 2025",
+    "A third stage of the national strategy",
+    "The government launched the third stage of the national strategy for artificial intelligence after an interministerial committee on AI.",
+    "https://www.info.gouv.fr/actualite/ia-une-nouvelle-impulsion-pour-la-strategie-nationale",
+    "info.gouv.fr"
+   ],
+   [
+    "9 February 2025",
+    "109 billion euros announced",
+    "The President of the Republic announced 109 billion euros of private investment in AI in France over the coming years.",
+    "https://www.info.gouv.fr/actualite/ia-une-nouvelle-impulsion-pour-la-strategie-nationale",
+    "info.gouv.fr"
+   ],
+   [
+    "21 May 2025",
+    "An AI campus in the Paris region",
+    "At the Choose France summit, MGX, Bpifrance, Mistral and NVIDIA announced 8.5 billion euros for an AI campus in the Paris region.",
+    "https://www.economie.gouv.fr/actualites/ia-des-investissements-records-annonces-lors-du-sommet-choose-france-2025",
+    "economie.gouv.fr"
+   ],
+   [
+    "29 October 2026",
+    "Mistral Large 4 weights published",
+    "Mistral published the weights of Mistral Large 4, a model its maker says was trained on European infrastructure.",
+    "https://mistral.ai/news/mistral-large-4-oss/",
+    "mistral.ai"
+   ]
+  ],
+  "facts_read": "Sources read on 17 December 2026.",
+  "l3": "The layers",
+  "h_layers": "Who holds what, <em>layer by layer.</em>",
+  "layers_lead": "A deployment is sovereign when every layer is held in France by the organisation.",
+  "layers_head": [
+   "Layer",
+   "What it is",
+   "Who holds it"
+  ],
+  "layers": [
+   [
+    "Compute",
+    "The servers and accelerators the models run on",
+    "The organisation, or a data centre in France in its own name"
+   ],
+   [
+    "Models",
+    "Open weight models the organisation can inspect and swap",
+    "The organisation, with the weights loaded in France"
+   ],
+   [
+    "Data",
+    "The records of the operation, under French and European law",
+    "The organisation, inside its own perimeter"
+   ],
+   [
+    "Ontology",
+    "The organisation written down as code",
+    "The organisation, in its own repository"
+   ],
+   [
+    "Agents",
+    "Software that drafts and acts on its rules",
+    "Its own managers, by role"
+   ],
+   [
+    "Memory",
+    "What the system learns from decisions and corrections",
+    "The organisation, never the vendor"
+   ],
+   [
+    "Talent",
+    "The engineers who build and change every layer",
+    "The organisation's own engineers, in France"
+   ]
+  ],
+  "l4": "The models",
+  "h_models": "Mistral first, <em>deployed where you are.</em>",
+  "models_lead": "French Stack deploys Mistral's open weight models first, from the largest to the smallest.",
+  "deploy_btn": "Every model we deploy"
+ },
+ "sov_fr": {
+  "path": "/ia-souveraine/",
+  "title": "IA souveraine en France | French Stack",
+  "desc": "L'IA souveraine en France : des modèles à poids ouverts détenus par l'organisation, sur du matériel en France, sous le droit français et européen.",
+  "kicker": "Souveraineté",
+  "h1": "L'IA souveraine en France.",
+  "l1": "En bref",
+  "h_answers": "L'IA souveraine en France, <em>en réponses simples.</em>",
+  "qa": [
+   [
+    "Que signifie l'IA souveraine en France ?",
+    "L'IA souveraine en France est une IA qu'une organisation française possède de bout en bout. Les modèles sont des modèles à poids ouverts qu'elle détient, Mistral en tête. Ils tournent sur du matériel situé en France, les données restent sous le droit français et européen, et ce que le système apprend reste dans l'organisation."
+   ],
+   [
+    "Pourquoi la France a besoin d'une IA souveraine ?",
+    "L'industrie, l'énergie, les transports et les services publics détiennent des données sur les citoyens, les réseaux et l'argent public. Avec une IA souveraine, ces données restent en France, l'organisation ne dépend d'aucun service de modèle étranger, et chaque décision est inscrite dans son propre registre."
+   ],
+   [
+    "Comment une organisation française construit une IA souveraine ?",
+    "Elle commence par une opération et une équipe. Nos ingénieurs écrivent cette opération dans Hyper Ontology avec les siens. Des agents Hyper Pragma y travaillent avec une personne nommée qui approuve chaque action, et l'ensemble tourne sur des modèles à poids ouverts entre les murs de l'organisation."
+   ],
+   [
+    "Qui déploie l'IA souveraine en France ?",
+    "French Stack déploie des modèles à poids ouverts, Mistral en tête, dans l'industrie et les institutions françaises. Notre objectif est d'aider l'IA souveraine française à gagner, en France et en Europe."
+   ]
+  ],
+  "l2": "Les faits, datés",
+  "h_facts": "La politique française, <em>lue pour une organisation.</em>",
+  "facts_lead": "Chaque fait qui suit a été lu à sa source et renvoie vers elle.",
+  "facts": [
+   [
+    "6 février 2025",
+    "Troisième étape de la stratégie nationale",
+    "Le Gouvernement lance la troisième étape de la stratégie nationale pour l'intelligence artificielle, à l'issue d'un comité interministériel de l'IA.",
+    "https://www.info.gouv.fr/actualite/ia-une-nouvelle-impulsion-pour-la-strategie-nationale",
+    "info.gouv.fr"
+   ],
+   [
+    "9 février 2025",
+    "109 milliards d'euros annoncés",
+    "Le président de la République annonce 109 milliards d'euros d'investissements privés dans l'IA en France au cours des prochaines années.",
+    "https://www.info.gouv.fr/actualite/ia-une-nouvelle-impulsion-pour-la-strategie-nationale",
+    "info.gouv.fr"
+   ],
+   [
+    "21 mai 2025",
+    "Un campus IA en région parisienne",
+    "Au sommet Choose France, MGX, Bpifrance, Mistral et NVIDIA annoncent 8,5 milliards d'euros pour un campus IA en région parisienne.",
+    "https://www.economie.gouv.fr/actualites/ia-des-investissements-records-annonces-lors-du-sommet-choose-france-2025",
+    "economie.gouv.fr"
+   ],
+   [
+    "29 octobre 2026",
+    "Les poids de Mistral Large 4 sont publiés",
+    "Mistral publie les poids de Mistral Large 4, un modèle entraîné sur une infrastructure européenne selon son éditeur.",
+    "https://mistral.ai/news/mistral-large-4-oss/",
+    "mistral.ai"
+   ]
+  ],
+  "facts_read": "Sources lues le 17 décembre 2026.",
+  "l3": "Les couches",
+  "h_layers": "Qui détient quoi, <em>couche par couche.</em>",
+  "layers_lead": "Un déploiement est souverain quand chaque couche est détenue en France par l'organisation.",
+  "layers_head": [
+   "Couche",
+   "Ce que c'est",
+   "Qui la détient"
+  ],
+  "layers": [
+   [
+    "Calcul",
+    "Les serveurs et accélérateurs sur lesquels tournent les modèles",
+    "L'organisation, ou un centre de données en France à son nom"
+   ],
+   [
+    "Modèles",
+    "Des modèles à poids ouverts que l'organisation peut inspecter et remplacer",
+    "L'organisation, avec les poids chargés en France"
+   ],
+   [
+    "Données",
+    "Les données de l'activité, sous le droit français et européen",
+    "L'organisation, dans son périmètre"
+   ],
+   [
+    "Ontologie",
+    "L'organisation écrite sous forme de code",
+    "L'organisation, dans son propre dépôt"
+   ],
+   [
+    "Agents",
+    "Des logiciels qui rédigent et agissent selon ses règles",
+    "Ses responsables, par rôle"
+   ],
+   [
+    "Mémoire",
+    "Ce que le système apprend des décisions et des corrections",
+    "L'organisation, jamais le fournisseur"
+   ],
+   [
+    "Talents",
+    "Les ingénieurs qui construisent et modifient chaque couche",
+    "Les ingénieurs de l'organisation, en France"
+   ]
+  ],
+  "l4": "Les modèles",
+  "h_models": "Mistral en tête, <em>déployé chez vous.</em>",
+  "models_lead": "French Stack déploie d'abord les modèles à poids ouverts de Mistral, du plus grand au plus petit.",
+  "deploy_btn": "Tous les modèles que nous déployons"
+ },
+ "editions": {
+  "fr": [
+   [
+    "/",
+    "/fr/"
+   ],
+   [
+    "/french-sovereign-ai/",
+    "/ia-souveraine/"
+   ]
+  ]
+ },
+ "langs": [
+  "fr"
+ ],
+ "lang_links": [
+  [
+   "/fr/",
+   "Français"
+  ],
+  [
+   "/ia-souveraine/",
+   "IA souveraine"
+  ]
+ ],
+ "faq": [
+  [
+   "What is French Stack?",
+   "French Stack is a sovereign AI deployment platform for France. It deploys open weight models, led by Mistral's, on hardware a French organisation holds, with Hyper Ontology, Hyper Pragma, Hyper Engram and Hyper Noesis above them. Our goal is to help French Sovereign AI win, in France and across Europe."
+  ],
+  [
+   "Who is building French Stack?",
+   "French Stack is a fully owned subsidiary of CodeNinja. Its leadership is Muhammad Umar, Mukhtar Ahmad Baig, Adil Khalil and Ibrar Hussain. Its home is frenchstack.ai."
+  ],
+  [
+   "What is French sovereign AI?",
+   "AI a French organisation holds, understands and improves. The models are open weight and run on hardware in France. The records stay under French and European law. The ontology, the rules agents act on and everything the system learns belong to the organisation."
+  ],
+  [
+   "Is French Stack the French AI Stack?",
+   "Yes. French Stack is the French AI Stack: the platforms a French organisation holds to run open weight models on its own work. Both names mean the same company at frenchstack.ai."
+  ]
+ ],
+ "about_tail": "Sovereign AI Deployed in France",
+ "about_desc": "About French Stack: a sovereign AI deployment platform for France, built to help French Sovereign AI win in France and across Europe.",
+ "pp": {
+  "op": "Rail maintenance window",
+  "objs": [
+   "trainset",
+   "wheelset",
+   "work order",
+   "spare part"
+  ],
+  "approver": "maintenance manager",
+  "placecap": "France",
+  "st": {
+   "pragma": [
+    "Agents on French open weights.",
+    "Governed by your rules, inside your perimeter, better after every run."
+   ],
+   "ontology": [
+    "The organisation, written down once.",
+    "In meaning and rules every model reads, held in France."
+   ],
+   "engram": [
+    "Your organisation's judgment, kept in France.",
+    "Every decision becomes memory, and memory becomes weights you own."
+   ],
+   "noesis": [
+    "A model you hold is a model you can read.",
+    "Open the weights held in France and see what your model judges with."
+   ]
+  }
+ },
+ "models": [
+  {
+   "slug": "mistral-large-4",
+   "name": "Mistral Large 4",
+   "maker": "Mistral AI",
+   "origin": "France",
+   "tier": "Frontier",
+   "released": "29 October 2026",
+   "what": "Mistral Large 4 is the flagship open weight model from Mistral AI in France, built for instruction, reasoning and agentic work. Its weights were published on 29 October 2026, and its maker says it was trained on European infrastructure.",
+   "size": "About 1.05 trillion parameters in total, 52 billion active, and a context window of 1 million tokens. It reads text and images and works in more than 160 languages.",
+   "licence": "Mistral Ecosystem Open Weight License. Read the licence in the repository you download; a business that sells model access as a service needs a separate licence from Mistral.",
+   "hardware": "A model of this size runs on a server node with several data centre GPUs. We size the node with you against the build you choose.",
+   "hw_short": "A server node with several data centre GPUs",
+   "src": "https://mistral.ai/news/mistral-large-4-oss/",
+   "src_label": "Mistral's announcement",
+   "cost": [
+    [
+     "The weights are free to download under the maker's licence.",
+     "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+     "The weights"
+    ]
+   ],
+   "local": "Mistral Large 4 is a data centre model. For a laptop, a desktop or a small site server, Ministral 3 runs beside it on the same ontology."
+  },
+  {
+   "slug": "mistral-small-4",
+   "name": "Mistral Small 4",
+   "maker": "Mistral AI",
+   "origin": "France",
+   "tier": "Frontier",
+   "released": "March 2026",
+   "what": "Mistral Small 4 is an efficient open weight model from Mistral AI that unifies instruction, reasoning and coding in one model.",
+   "size": "119 billion parameters in total, 6.5 billion active. It reads text and images.",
+   "licence": "Apache 2.0.",
+   "hardware": "Small 4 keeps a small active set, so it serves many requests from one server. We size the server with you against the build you choose.",
+   "hw_short": "One server, sized with you",
+   "src": "https://mistral.ai/research/",
+   "src_label": "Mistral's model catalogue",
+   "cost": [
+    [
+     "The weights are free of charge under Apache 2.0.",
+     "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603",
+     "The weights"
+    ]
+   ],
+   "local": "Mistral Small 4 runs in a server room. For one machine at a site, Ministral 3 runs beside it on the same ontology."
+  },
+  {
+   "slug": "ministral-3",
+   "name": "Ministral 3",
+   "maker": "Mistral AI",
+   "origin": "France",
+   "tier": "Local",
+   "released": "December 2025",
+   "what": "Ministral 3 is Mistral AI's family of compact open weight models for edge devices, in three sizes, with image understanding.",
+   "size": "Three sizes: 3 billion, 8 billion and 14 billion parameters. It reads text and images.",
+   "licence": "Apache 2.0.",
+   "hardware": "Built for edge devices and single machines. The smallest size suits a device at the site; the largest suits a workstation.",
+   "hw_short": "One machine at the site",
+   "src": "https://mistral.ai/research/",
+   "src_label": "Mistral's model catalogue",
+   "cost": [
+    [
+     "The weights are free of charge under Apache 2.0.",
+     "https://huggingface.co/mistralai/models",
+     "The weights"
+    ]
+   ],
+   "local": "Ministral 3 is the local track: one machine, no cloud, no network path out."
+  }
+ ],
+ "fit": {
+  "pragma": {
+   "mistral-large-4": "Large 4 carries the long agentic work. With a context window of 1 million tokens and more than 160 languages, it reads a whole operation's records in one pass, in French or any working language, and Hyper Pragma routes each action it drafts to a named approver.",
+   "mistral-small-4": "Small 4 unifies instruction, reasoning and coding in one model, so Hyper Pragma runs most everyday agents on it and keeps the largest model for the hardest work.",
+   "ministral-3": "Ministral 3 is built for edge devices, so Hyper Pragma places an agent at the site itself: a depot, a plant or a control room with no link out."
+  },
+  "ontology": {
+   "mistral-large-4": "A context window of 1 million tokens is only useful if the model knows what it is reading. Hyper Ontology hands Large 4 the objects, the links and the legal actions first.",
+   "mistral-small-4": "Small 4 reads images as well as text. Each picture arrives tied to the object it shows: the asset, the site, the work order.",
+   "ministral-3": "A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly."
+  },
+  "engram": {
+   "mistral-large-4": "Every draft Large 4 writes and every correction a person makes is kept. That record is the teaching material for the model you will own.",
+   "mistral-small-4": "Corrections made on everyday work are the densest signal you have. Hyper Engram keeps every one of them.",
+   "ministral-3": "The judgment gathered from larger models is distilled into a small model such as Ministral 3, so a site keeps its expertise on one machine."
+  },
+  "noesis": {
+   "mistral-large-4": "Large 4 ships under Mistral's own open weight licence, so read it first. Hyper Noesis works on the weights you hold and on any model Hyper Engram distills.",
+   "mistral-small-4": "Small 4 ships under Apache 2.0 with open weights, so nothing stands between Hyper Noesis and the model.",
+   "ministral-3": "Ministral 3 ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand."
+  }
+ }
+}
