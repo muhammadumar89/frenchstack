@@ -20,7 +20,7 @@ Elle commence par une opération et une équipe. Nos ingénieurs écrivent cette
 
 ### Qui déploie l'IA souveraine en France ? 
 
-French Stack déploie des modèles à poids ouverts, Mistral en tête, dans l'industrie et les institutions françaises. Notre objectif est d'aider l'IA souveraine française à gagner, en France et en Europe. §02 Les faits, datés 
+French Stack déploie des modèles à poids ouverts, Mistral en tête, dans l'industrie et les institutions françaises. Notre objectif est d'aider l'IA souveraine française à gagner, en France et en Europe. La définition, version 1.0 §02 Les faits, datés 
 
 ## La politique française, lue pour une organisation. 
 
@@ -82,7 +82,7 @@ Talents Les ingénieurs qui construisent et modifient chaque couche Les ingénie
 
 ## Mistral en tête, déployé chez vous. 
 
-French Stack déploie d'abord les modèles à poids ouverts de Mistral, du plus grand au plus petit. Mistral Large 4 Mistral Small 4 Ministral 3 Tous les modèles que nous déployons 
+French Stack déploie d'abord les modèles à poids ouverts de Mistral, du plus grand au plus petit. Mistral Large 4 Mistral Small 4 Ministral 3 Timestral Tous les modèles que nous déployons 
 
 Hyper Anthologies · La plateforme des poids ouverts français 
 

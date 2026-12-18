@@ -76,6 +76,16 @@ One machine at the site
 
 Ministral 3 ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand. 
 
+- 
+
+Local model 
+
+### Timestral 
+
+CPU or GPU, at the site 
+
+Timestral is small enough to open fully. Hyper Noesis inspects which past readings each forecast leaned on, on weights you hold under their licence. 
+
 Every model we deploy 
 
 /0.1 

@@ -20,7 +20,7 @@ It starts with one operation and one team. Our engineers write that operation do
 
 ### Who deploys sovereign AI in France? 
 
-French Stack deploys open weight models, led by Mistral's, inside French industry and public institutions. Our goal is to help French Sovereign AI win, in France and across Europe. §02 The facts, dated 
+French Stack deploys open weight models, led by Mistral's, inside French industry and public institutions. Our goal is to help French Sovereign AI win, in France and across Europe. The definition, version 1.0 The blog §02 The facts, dated 
 
 ## French policy, read for an organisation. 
 
@@ -82,7 +82,7 @@ Talent The engineers who build and change every layer The organisation's own eng
 
 ## Mistral first, deployed where you are. 
 
-French Stack deploys Mistral's open weight models first, from the largest to the smallest. Mistral Large 4 Mistral Small 4 Ministral 3 Every model we deploy 
+French Stack deploys Mistral's open weight models first, from the largest to the smallest. Mistral Large 4 Mistral Small 4 Ministral 3 Timestral Every model we deploy 
 
 Hyper Anthologies · The platform for French open weights 
 

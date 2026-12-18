@@ -76,6 +76,16 @@ One machine at the site
 
 Ministral 3 is built for edge devices, so Hyper Pragma places an agent at the site itself: a depot, a plant or a control room with no link out. 
 
+- 
+
+Local model 
+
+### Timestral 
+
+CPU or GPU, at the site 
+
+Timestral forecasts, it does not converse. Hyper Pragma sends each forecast that leaves its range to an agent on a larger Mistral model, which drafts what to do and routes it to a named engineer. 
+
 Every model we deploy 
 
 /0.1 

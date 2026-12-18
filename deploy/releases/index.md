@@ -14,6 +14,8 @@ Added Model Maker Maker's release Source
 
 17 December 2026 Ministral 3 Mistral AI December 2025 Mistral's model catalogue 
 
+18 December 2026 Timestral Mistral AI October 2026 Timestral 209M model card 
+
 A model is added once its maker has published the weights and a model card. 
 
 Start here 

@@ -115,7 +115,7 @@ It starts with one operation and one team. Our engineers write that operation do
 
 ### Who deploys sovereign AI in France? 
 
-French Stack deploys open weight models, led by Mistral's, inside French industry and public institutions. Our goal is to help French Sovereign AI win, in France and across Europe. §02 The facts, dated 
+French Stack deploys open weight models, led by Mistral's, inside French industry and public institutions. Our goal is to help French Sovereign AI win, in France and across Europe. The definition, version 1.0 The blog §02 The facts, dated 
 
 ## French policy, read for an organisation. 
 
@@ -177,7 +177,7 @@ Talent The engineers who build and change every layer The organisation's own eng
 
 ## Mistral first, deployed where you are. 
 
-French Stack deploys Mistral's open weight models first, from the largest to the smallest. Mistral Large 4 Mistral Small 4 Ministral 3 Every model we deploy 
+French Stack deploys Mistral's open weight models first, from the largest to the smallest. Mistral Large 4 Mistral Small 4 Ministral 3 Timestral Every model we deploy 
 
 Hyper Anthologies · The platform for French open weights 
 
@@ -323,7 +323,7 @@ Elle commence par une opération et une équipe. Nos ingénieurs écrivent cette
 
 ### Qui déploie l'IA souveraine en France ? 
 
-French Stack déploie des modèles à poids ouverts, Mistral en tête, dans l'industrie et les institutions françaises. Notre objectif est d'aider l'IA souveraine française à gagner, en France et en Europe. §02 Les faits, datés 
+French Stack déploie des modèles à poids ouverts, Mistral en tête, dans l'industrie et les institutions françaises. Notre objectif est d'aider l'IA souveraine française à gagner, en France et en Europe. La définition, version 1.0 §02 Les faits, datés 
 
 ## La politique française, lue pour une organisation. 
 
@@ -385,7 +385,7 @@ Talents Les ingénieurs qui construisent et modifient chaque couche Les ingénie
 
 ## Mistral en tête, déployé chez vous. 
 
-French Stack déploie d'abord les modèles à poids ouverts de Mistral, du plus grand au plus petit. Mistral Large 4 Mistral Small 4 Ministral 3 Tous les modèles que nous déployons 
+French Stack déploie d'abord les modèles à poids ouverts de Mistral, du plus grand au plus petit. Mistral Large 4 Mistral Small 4 Ministral 3 Timestral Tous les modèles que nous déployons 
 
 Hyper Anthologies · La plateforme des poids ouverts français 
 
@@ -412,6 +412,128 @@ Garder ce que votre activité apprend, et le distiller en poids que vous posséd
 ### Hyper Noesis 
 
 Ouvrir les poids que vous détenez, et voir les concepts avec lesquels votre modèle juge /0.4 
+
+Commencer ici 
+
+## Apportez une opération et une équipe. 
+
+Commencez par un déploiement guidé sur vos propres données, entre vos propres murs, en France. Demander un déploiement Voir ce que nous déployons
+
+---
+
+Source: https://frenchstack.ai/french-sovereign-ai/definition/
+
+The definition, version 1.0 
+
+# French sovereign AI, defined. 
+
+French sovereign AI is AI a French organisation owns end to end. The models are open weight models it holds, led by Mistral's. They run on hardware in France, the records stay under French and European law, and what the system learns stays with the organisation. §01 Four tests 
+
+## An organisation can check each one. All four must hold. 
+
+A system is French sovereign AI when it passes all four tests below. Each one is a fact about the organisation, not a claim by a vendor. 
+
+### 1. Open weight models it holds, led by Mistral's 
+
+The models are open weight models, Mistral's first, and the organisation holds a copy of the weights. 
+
+### 2. Hardware in France 
+
+The weights run on hardware the organisation owns or controls in France, on premises or air gapped where the work requires it. 
+
+### 3. Records under French and European law 
+
+The data, the ontology, the rules and the record of every action stay inside the organisation's own perimeter, under French and European law. 
+
+### 4. A named person decides 
+
+Agents act on rules the organisation wrote, and a named person in the organisation approves every decision that matters. §02 Cite this 
+
+## Use the term. Link the version. 
+
+Writers, analysts and public bodies may quote this definition. Please cite the version you used. 
+
+### Plain citation 
+
+Muhammad Umar. French Sovereign AI: A Definition, version 1.0. French Stack, 18 December 2026. https://frenchstack.ai/french-sovereign-ai/definition/ 
+
+### BibTeX @misc{frenchstack_definition_1_0,
+ author = {Umar, Muhammad},
+ title = {French Sovereign AI: A Definition, version 1.0},
+ publisher = {French Stack},
+ year = {2026},
+ month = dec,
+ url = {https://frenchstack.ai/french-sovereign-ai/definition/}
+} 
+
+Version Date Change 
+
+1.0 18 December 2026 First published: the definition and its four tests, in English and French. §03 Read next 
+
+## The models that pass the first test. The answers in full. 
+
+Every model we deploy is an open weight model an organisation can hold in France. French sovereign AI, in full Every model we deploy La définition en français 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/ia-souveraine/definition/
+
+La définition, version 1.0 
+
+# L'IA souveraine, définie. 
+
+L'IA souveraine en France est une IA qu'une organisation française possède de bout en bout. Les modèles sont des modèles à poids ouverts qu'elle détient, Mistral en tête. Ils tournent sur du matériel situé en France, les données restent sous le droit français et européen, et ce que le système apprend reste dans l'organisation. §01 Quatre critères 
+
+## Chacun se vérifie. Les quatre doivent tenir. 
+
+Un système relève de l'IA souveraine quand il remplit les quatre critères ci dessous. Chacun est un fait sur l'organisation, pas une promesse d'un fournisseur. 
+
+### 1. Des modèles à poids ouverts qu'elle détient, Mistral en tête 
+
+Les modèles sont des modèles à poids ouverts, ceux de Mistral d'abord, et l'organisation détient une copie des poids. 
+
+### 2. Du matériel en France 
+
+Les poids tournent sur du matériel que l'organisation possède ou contrôle en France, sur site ou isolé du réseau quand le travail l'exige. 
+
+### 3. Des données sous le droit français et européen 
+
+Les données, l'ontologie, les règles et la trace de chaque action restent dans le périmètre de l'organisation, sous le droit français et européen. 
+
+### 4. Une personne nommée décide 
+
+Les agents agissent selon des règles écrites par l'organisation, et une personne nommée en son sein approuve chaque décision qui compte. §02 Citer 
+
+## Employez le terme. Citez la version. 
+
+Journalistes, analystes et organismes publics peuvent citer cette définition. Merci d'indiquer la version utilisée. 
+
+### Citation simple 
+
+Muhammad Umar. L'IA souveraine en France : une définition, version 1.0. French Stack, 18 décembre 2026. https://frenchstack.ai/ia-souveraine/definition/ 
+
+### BibTeX @misc{frenchstack_definition_1_0,
+ author = {Umar, Muhammad},
+ title = {L'IA souveraine en France : une définition, version 1.0},
+ publisher = {French Stack},
+ year = {2026},
+ month = dec,
+ url = {https://frenchstack.ai/ia-souveraine/definition/}
+} 
+
+Version Date Changement 
+
+1.0 18 décembre 2026 Première publication : la définition et ses quatre critères, en français et en anglais. §03 À lire ensuite 
+
+## Les modèles qui remplissent le premier critère. Les réponses complètes. 
+
+Chaque modèle que nous déployons est un modèle à poids ouverts qu'une organisation peut détenir en France. L'IA souveraine en France Les modèles que nous déployons The definition in English 
 
 Commencer ici 
 
@@ -853,6 +975,150 @@ Start with a guided deployment on your own data, inside your own walls, in Franc
 
 ---
 
+Source: https://frenchstack.ai/deploy/timestral/
+
+Deploy · Local model 
+
+# Timestral, deployed inside your walls. 
+
+Timestral is Mistral AI's family of open weight time series models: it forecasts the next readings of a meter, a pump or a line, with a range, without being trained on your data first. §01 The model 
+
+## What Timestral is, from its maker. 
+
+Every fact below is read from the maker's own page and linked. 
+
+### Maker and origin 
+
+Mistral AI. Origin: France. 
+
+### Size 
+
+Four sizes: 209 million, 123 million, 28 million and 5 million parameters. It reads up to 32,768 time steps and forecasts up to 1,024 in one pass. 
+
+### Licence 
+
+A modified MIT licence, as Mistral states on the model card. 
+
+Read on 18 December 2026: Timestral 209M model card §02 Hardware 
+
+## What it runs on. 
+
+Timestral runs on a CPU or a GPU. The largest size fits on an ordinary server at the site; the smallest runs beside a control system. §03 Environments 
+
+## Where we deploy it. 
+
+Three environments, all of them yours. The organisation chooses, and the weights never leave it. 
+
+### On premises 
+
+In your own server room, on servers you own. 
+
+### Air gapped 
+
+No network path out. Updates are carried in and checked by you. 
+
+### In country data centre 
+
+A hall in France, under a contract in your own name. §04 The deployment design 
+
+## The stack above Timestral. 
+
+A model alone runs nothing. This is how the four platforms of Hyper Anthologies sit on Timestral inside your organisation. 
+
+### Hyper Ontology and Timestral 
+
+A forecast means little until it is tied to the thing it measures. Hyper Ontology gives every series its asset, its site and the rules that apply when it leaves its range. 
+
+### Hyper Pragma and Timestral 
+
+Timestral forecasts, it does not converse. Hyper Pragma sends each forecast that leaves its range to an agent on a larger Mistral model, which drafts what to do and routes it to a named engineer. 
+
+### Hyper Engram and Timestral 
+
+Each time an engineer acts or declines on a forecast, Hyper Engram keeps it, so the next alarm carries what was decided the last time the same pattern came. 
+
+### Hyper Noesis and Timestral 
+
+Timestral is small enough to open fully. Hyper Noesis inspects which past readings each forecast leaned on, on weights you hold under their licence. Hyper Pragma Hyper Ontology Hyper Engram Hyper Noesis §05 Steps and timeline 
+
+## Ninety days, one operation. 
+
+We deploy as a managed engagement. Our engineers work inside your environment with yours. 
+
+- 
+
+Weeks 1 to 2 
+
+### Simulate 
+
+We model one operation in Hyper Praxis and agree the measure with you before anything is installed. 
+
+- 
+
+Weeks 2 to 4 
+
+### Install 
+
+We load Timestral on hardware you hold and prove that no call leaves your boundary. 
+
+- 
+
+Weeks 3 to 6 
+
+### Write the ontology 
+
+Our engineers sit with yours and write the operation down in Hyper Ontology. 
+
+- 
+
+Weeks 6 to 12 
+
+### Run the agents 
+
+Hyper Pragma agents draft on Timestral. A named named person at the organisation approves every action that matters. 
+
+- 
+
+Day 90 
+
+### Measure and hand over 
+
+The operation is measured against its own baseline, and you hold everything that was built. §06 Indicative cost 
+
+## What you pay for, in public figures. 
+
+Open weights change the bill: you pay for hardware, power and the work, with no token meter on your own servers. 
+
+The weights are free of charge under the licence on the model card. The Timestral collection 
+
+Servers are quoted by your hardware vendor against the hardware above. Our fee is quoted for each deployment, for one operation at a time. §07 Run it locally 
+
+## The same stack, on one machine. 
+
+Timestral is the local model: it runs at the site on a CPU, and a larger Mistral model in the server room explains what it saw. §08 What you hold 
+
+## On the last day, it is all yours. 
+
+Nothing built from your operation belongs to a vendor. 
+
+The weights of Timestral, on your own hardware. 
+
+The ontology of the operation, as code in your own repository. 
+
+The agents, their rules and the record of every action. 
+
+The memory, and any weights distilled from it. 
+
+The means to inspect and correct what the model has learned. Request this deployment Every model we deploy 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
 Source: https://frenchstack.ai/deploy/
 
 Deploy 
@@ -872,6 +1138,8 @@ Mistral Large 4 Mistral AI France Frontier A server node with several data centr
 Mistral Small 4 Mistral AI France Frontier One server, sized with you March 2026 
 
 Ministral 3 Mistral AI France Local One machine at the site December 2025 
+
+Timestral Mistral AI France Local CPU or GPU, at the site October 2026 
 
 Mistral's open weight models come first on French Stack. Other European and American models are added where they fit. Facts read on 17 December 2026. The release record §02 Where it runs 
 
@@ -952,6 +1220,8 @@ Added Model Maker Maker's release Source
 17 December 2026 Mistral Small 4 Mistral AI March 2026 Mistral's model catalogue 
 
 17 December 2026 Ministral 3 Mistral AI December 2025 Mistral's model catalogue 
+
+18 December 2026 Timestral Mistral AI October 2026 Timestral 209M model card 
 
 A model is added once its maker has published the weights and a model card. 
 
@@ -1040,6 +1310,16 @@ Local model
 One machine at the site 
 
 Ministral 3 is built for edge devices, so Hyper Pragma places an agent at the site itself: a depot, a plant or a control room with no link out. 
+
+- 
+
+Local model 
+
+### Timestral 
+
+CPU or GPU, at the site 
+
+Timestral forecasts, it does not converse. Hyper Pragma sends each forecast that leaves its range to an agent on a larger Mistral model, which drafts what to do and routes it to a named engineer. 
 
 Every model we deploy 
 
@@ -1209,6 +1489,16 @@ One machine at the site
 
 A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly. 
 
+- 
+
+Local model 
+
+### Timestral 
+
+CPU or GPU, at the site 
+
+A forecast means little until it is tied to the thing it measures. Hyper Ontology gives every series its asset, its site and the rules that apply when it leaves its range. 
+
 Every model we deploy 
 
 /0.1 
@@ -1376,6 +1666,16 @@ Local model
 One machine at the site 
 
 The judgment gathered from larger models is distilled into a small model such as Ministral 3, so a site keeps its expertise on one machine. 
+
+- 
+
+Local model 
+
+### Timestral 
+
+CPU or GPU, at the site 
+
+Each time an engineer acts or declines on a forecast, Hyper Engram keeps it, so the next alarm carries what was decided the last time the same pattern came. 
 
 Every model we deploy 
 
@@ -1545,6 +1845,16 @@ One machine at the site
 
 Ministral 3 ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand. 
 
+- 
+
+Local model 
+
+### Timestral 
+
+CPU or GPU, at the site 
+
+Timestral is small enough to open fully. Hyper Noesis inspects which past readings each forecast leaned on, on weights you hold under their licence. 
+
 Every model we deploy 
 
 /0.1 
@@ -1626,6 +1936,78 @@ Keep what your operation learns, and distill it into weights you own /0.3
 ### Hyper Noesis 
 
 Open the weights you hold, and see the concepts your model judges with /0.4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/blog/paris-water-main-break-france/
+
+Blog · City water and rail 
+
+# One main breaks, two networks stop: French sovereign AI for a city's water and rail 
+
+On 6 December a drinking water main broke beside the Champ de Mars in Paris. Water cut for thousands, a RER C station flooded. One model of both networks sees the second failure coming. Photo: Adrien Olichon, Paris · Pexels (cropped) 
+
+18 December 2026 · Muhammad Umar · Cofounder, French Stack 
+
+## The problem 
+
+On Sunday 6 December 2026, at about 11:30, a drinking water main broke under the pavement at the corner of the quai Jacques Chirac and the avenue de Suffren in Paris. France 3 reported that thousands of users in the 7th and 15th arrondissements lost their tap water. 
+
+The water rose to 80 centimetres in the street, then ran down into the Champ de Mars station of the RER C. Le Figaro reported thousands of cubic metres of water in the station and on the tracks, and the station still closed the next morning. 
+
+Water came back to homes at about four in the afternoon. The crews on the day did what crews do: closed the valves, pumped the station, checked the signals. 
+
+## How it runs today 
+
+A city's water mains and the rail lines beneath them are mapped by different operators, in different systems. Each one knows its own assets well. 
+
+What neither map holds is the line between them: which main runs over which station, which cable room sits below which valve. So when a main breaks, what it will reach next is worked out by phone, in the first hour. 
+
+## What the AI does 
+
+One ontology holds both networks as one model: every main, valve and pressure zone, and every station, cable room and signal box beneath them, joined where they meet. When pressure drops on one main, agents read the model and draft the list of what lies below it, and the valves that isolate it fastest. 
+
+The duty engineer at the water operator approves the valve plan. The rail operator's duty officer sees the same list at the same minute, and decides on the station. 
+
+## How it is deployed 
+
+The model runs on Mistral Small 4, an open weight model made in France, on servers the operators hold in France. The ontology is code in their own repository; the records of both networks never leave their walls. 
+
+Each operator keeps its own data and its own decisions. What they share is the map of where their assets meet, and a record of every action taken on it. 
+
+## Why the operator owns it 
+
+A city learns from every break. When the judgment of each one stays with the operators, the next break is met with what the last one taught. 
+
+That is French sovereign AI in practice: models from France, on hardware held in France, and the learning kept by the people who run the city. 
+
+We are building French Stack to help French Sovereign AI win, in France and across Europe. The industrial data ontology design French Sovereign AI Deploy Mistral Small 4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/blog/
+
+Blog 
+
+# One problem at a time, solved in the open. 
+
+Each post takes one dated public problem in France and shows how an operator solves it on models made in France, on hardware it holds. 18 December 2026 · City water and rail 
+
+### One main breaks, two networks stop: French sovereign AI for a city's water and rail 
+
+A Paris water main broke on 6 December and flooded a RER C station. French sovereign AI joins the water and rail networks in one model an operator holds. → 
 
 Start here 
 

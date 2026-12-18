@@ -76,6 +76,16 @@ One machine at the site
 
 The judgment gathered from larger models is distilled into a small model such as Ministral 3, so a site keeps its expertise on one machine. 
 
+- 
+
+Local model 
+
+### Timestral 
+
+CPU or GPU, at the site 
+
+Each time an engineer acts or declines on a forecast, Hyper Engram keeps it, so the next alarm carries what was decided the last time the same pattern came. 
+
 Every model we deploy 
 
 /0.1 

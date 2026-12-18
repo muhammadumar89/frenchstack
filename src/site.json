@@ -324,7 +324,17 @@
   "l4": "The models",
   "h_models": "Mistral first, <em>deployed where you are.</em>",
   "models_lead": "French Stack deploys Mistral's open weight models first, from the largest to the smallest.",
-  "deploy_btn": "Every model we deploy"
+  "deploy_btn": "Every model we deploy",
+  "more": [
+   [
+    "/french-sovereign-ai/definition/",
+    "The definition, version 1.0"
+   ],
+   [
+    "/blog/",
+    "The blog"
+   ]
+  ]
  },
  "sov_fr": {
   "path": "/ia-souveraine/",
@@ -434,7 +444,13 @@
   "l4": "Les modèles",
   "h_models": "Mistral en tête, <em>déployé chez vous.</em>",
   "models_lead": "French Stack déploie d'abord les modèles à poids ouverts de Mistral, du plus grand au plus petit.",
-  "deploy_btn": "Tous les modèles que nous déployons"
+  "deploy_btn": "Tous les modèles que nous déployons",
+  "more": [
+   [
+    "/ia-souveraine/definition/",
+    "La définition, version 1.0"
+   ]
+  ]
  },
  "editions": {
   "fr": [
@@ -445,6 +461,10 @@
    [
     "/french-sovereign-ai/",
     "/ia-souveraine/"
+   ],
+   [
+    "/french-sovereign-ai/definition/",
+    "/ia-souveraine/definition/"
    ]
   ]
  },
@@ -579,28 +599,186 @@
     ]
    ],
    "local": "Ministral 3 is the local track: one machine, no cloud, no network path out."
+  },
+  {
+   "slug": "timestral",
+   "name": "Timestral",
+   "maker": "Mistral AI",
+   "origin": "France",
+   "tier": "Local",
+   "released": "October 2026",
+   "what": "Timestral is Mistral AI's family of open weight time series models: it forecasts the next readings of a meter, a pump or a line, with a range, without being trained on your data first.",
+   "size": "Four sizes: 209 million, 123 million, 28 million and 5 million parameters. It reads up to 32,768 time steps and forecasts up to 1,024 in one pass.",
+   "licence": "A modified MIT licence, as Mistral states on the model card.",
+   "hardware": "Timestral runs on a CPU or a GPU. The largest size fits on an ordinary server at the site; the smallest runs beside a control system.",
+   "hw_short": "CPU or GPU, at the site",
+   "src": "https://huggingface.co/mistralai/Timestral-209M",
+   "src_label": "Timestral 209M model card",
+   "cost": [
+    [
+     "The weights are free of charge under the licence on the model card.",
+     "https://huggingface.co/collections/mistralai/mistral-time-series",
+     "The Timestral collection"
+    ]
+   ],
+   "local": "Timestral is the local model: it runs at the site on a CPU, and a larger Mistral model in the server room explains what it saw.",
+   "read": "18 December 2026"
   }
  ],
  "fit": {
   "pragma": {
    "mistral-large-4": "Large 4 carries the long agentic work. With a context window of 1 million tokens and more than 160 languages, it reads a whole operation's records in one pass, in French or any working language, and Hyper Pragma routes each action it drafts to a named approver.",
    "mistral-small-4": "Small 4 unifies instruction, reasoning and coding in one model, so Hyper Pragma runs most everyday agents on it and keeps the largest model for the hardest work.",
-   "ministral-3": "Ministral 3 is built for edge devices, so Hyper Pragma places an agent at the site itself: a depot, a plant or a control room with no link out."
+   "ministral-3": "Ministral 3 is built for edge devices, so Hyper Pragma places an agent at the site itself: a depot, a plant or a control room with no link out.",
+   "timestral": "Timestral forecasts, it does not converse. Hyper Pragma sends each forecast that leaves its range to an agent on a larger Mistral model, which drafts what to do and routes it to a named engineer."
   },
   "ontology": {
    "mistral-large-4": "A context window of 1 million tokens is only useful if the model knows what it is reading. Hyper Ontology hands Large 4 the objects, the links and the legal actions first.",
    "mistral-small-4": "Small 4 reads images as well as text. Each picture arrives tied to the object it shows: the asset, the site, the work order.",
-   "ministral-3": "A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly."
+   "ministral-3": "A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly.",
+   "timestral": "A forecast means little until it is tied to the thing it measures. Hyper Ontology gives every series its asset, its site and the rules that apply when it leaves its range."
   },
   "engram": {
    "mistral-large-4": "Every draft Large 4 writes and every correction a person makes is kept. That record is the teaching material for the model you will own.",
    "mistral-small-4": "Corrections made on everyday work are the densest signal you have. Hyper Engram keeps every one of them.",
-   "ministral-3": "The judgment gathered from larger models is distilled into a small model such as Ministral 3, so a site keeps its expertise on one machine."
+   "ministral-3": "The judgment gathered from larger models is distilled into a small model such as Ministral 3, so a site keeps its expertise on one machine.",
+   "timestral": "Each time an engineer acts or declines on a forecast, Hyper Engram keeps it, so the next alarm carries what was decided the last time the same pattern came."
   },
   "noesis": {
    "mistral-large-4": "Large 4 ships under Mistral's own open weight licence, so read it first. Hyper Noesis works on the weights you hold and on any model Hyper Engram distills.",
    "mistral-small-4": "Small 4 ships under Apache 2.0 with open weights, so nothing stands between Hyper Noesis and the model.",
-   "ministral-3": "Ministral 3 ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand."
+   "ministral-3": "Ministral 3 ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand.",
+   "timestral": "Timestral is small enough to open fully. Hyper Noesis inspects which past readings each forecast leaned on, on weights you hold under their licence."
   }
+ },
+ "blog": {
+  "title": "Blog | French Sovereign AI at Work | French Stack",
+  "desc": "One public problem in France in every post, and the design that solves it on French open weight models, held in France by the operator.",
+  "h1": "One problem at a time, solved in the open.",
+  "lead": "Each post takes one dated public problem in France and shows how an operator solves it on models made in France, on hardware it holds."
+ },
+ "definition": {
+  "path": "/french-sovereign-ai/definition/",
+  "title": "French Sovereign AI: A Definition, Version 1.0 | French Stack",
+  "desc": "A citable, versioned definition of French sovereign AI: open weight models led by Mistral's, on hardware in France, with four tests anyone can check.",
+  "term": "French sovereign AI",
+  "code": "french-sovereign-ai",
+  "version": "1.0",
+  "date": "2026-12-18",
+  "date_text": "18 December 2026",
+  "cite_title": "French Sovereign AI: A Definition",
+  "kicker": "The definition, version 1.0",
+  "h1": "French sovereign AI, defined.",
+  "text": "French sovereign AI is AI a French organisation owns end to end. The models are open weight models it holds, led by Mistral's. They run on hardware in France, the records stay under French and European law, and what the system learns stays with the organisation.",
+  "l1": "Four tests",
+  "h_tests": "An organisation can check each one. <em>All four must hold.</em>",
+  "tests_lead": "A system is French sovereign AI when it passes all four tests below. Each one is a fact about the organisation, not a claim by a vendor.",
+  "tests": [
+   [
+    "Open weight models it holds, led by Mistral's",
+    "The models are open weight models, Mistral's first, and the organisation holds a copy of the weights."
+   ],
+   [
+    "Hardware in France",
+    "The weights run on hardware the organisation owns or controls in France, on premises or air gapped where the work requires it."
+   ],
+   [
+    "Records under French and European law",
+    "The data, the ontology, the rules and the record of every action stay inside the organisation's own perimeter, under French and European law."
+   ],
+   [
+    "A named person decides",
+    "Agents act on rules the organisation wrote, and a named person in the organisation approves every decision that matters."
+   ]
+  ],
+  "l2": "Cite this",
+  "h_cite": "Use the term. <em>Link the version.</em>",
+  "cite_lead": "Writers, analysts and public bodies may quote this definition. Please cite the version you used.",
+  "l_plain": "Plain citation",
+  "log_head": [
+   "Version",
+   "Date",
+   "Change"
+  ],
+  "log_first": "First published: the definition and its four tests, in English and French.",
+  "l3": "Read next",
+  "h_next": "The models that pass the first test. <em>The answers in full.</em>",
+  "next_lead": "Every model we deploy is an open weight model an organisation can hold in France.",
+  "next": [
+   [
+    "/french-sovereign-ai/",
+    "French sovereign AI, in full"
+   ],
+   [
+    "/deploy/",
+    "Every model we deploy"
+   ],
+   [
+    "/ia-souveraine/definition/",
+    "La définition en français"
+   ]
+  ]
+ },
+ "definition_fr": {
+  "path": "/ia-souveraine/definition/",
+  "title": "IA souveraine : une définition, version 1.0 | French Stack",
+  "desc": "Une définition citable et versionnée de l'IA souveraine en France : des modèles à poids ouverts, Mistral en tête, et quatre critères vérifiables.",
+  "term": "IA souveraine",
+  "code": "ia-souveraine",
+  "version": "1.0",
+  "date": "2026-12-18",
+  "date_text": "18 décembre 2026",
+  "cite_title": "L'IA souveraine en France : une définition",
+  "kicker": "La définition, version 1.0",
+  "h1": "L'IA souveraine, définie.",
+  "text": "L'IA souveraine en France est une IA qu'une organisation française possède de bout en bout. Les modèles sont des modèles à poids ouverts qu'elle détient, Mistral en tête. Ils tournent sur du matériel situé en France, les données restent sous le droit français et européen, et ce que le système apprend reste dans l'organisation.",
+  "l1": "Quatre critères",
+  "h_tests": "Chacun se vérifie. <em>Les quatre doivent tenir.</em>",
+  "tests_lead": "Un système relève de l'IA souveraine quand il remplit les quatre critères ci dessous. Chacun est un fait sur l'organisation, pas une promesse d'un fournisseur.",
+  "tests": [
+   [
+    "Des modèles à poids ouverts qu'elle détient, Mistral en tête",
+    "Les modèles sont des modèles à poids ouverts, ceux de Mistral d'abord, et l'organisation détient une copie des poids."
+   ],
+   [
+    "Du matériel en France",
+    "Les poids tournent sur du matériel que l'organisation possède ou contrôle en France, sur site ou isolé du réseau quand le travail l'exige."
+   ],
+   [
+    "Des données sous le droit français et européen",
+    "Les données, l'ontologie, les règles et la trace de chaque action restent dans le périmètre de l'organisation, sous le droit français et européen."
+   ],
+   [
+    "Une personne nommée décide",
+    "Les agents agissent selon des règles écrites par l'organisation, et une personne nommée en son sein approuve chaque décision qui compte."
+   ]
+  ],
+  "l2": "Citer",
+  "h_cite": "Employez le terme. <em>Citez la version.</em>",
+  "cite_lead": "Journalistes, analystes et organismes publics peuvent citer cette définition. Merci d'indiquer la version utilisée.",
+  "l_plain": "Citation simple",
+  "log_head": [
+   "Version",
+   "Date",
+   "Changement"
+  ],
+  "log_first": "Première publication : la définition et ses quatre critères, en français et en anglais.",
+  "l3": "À lire ensuite",
+  "h_next": "Les modèles qui remplissent le premier critère. <em>Les réponses complètes.</em>",
+  "next_lead": "Chaque modèle que nous déployons est un modèle à poids ouverts qu'une organisation peut détenir en France.",
+  "next": [
+   [
+    "/ia-souveraine/",
+    "L'IA souveraine en France"
+   ],
+   [
+    "/deploy/",
+    "Les modèles que nous déployons"
+   ],
+   [
+    "/french-sovereign-ai/definition/",
+    "The definition in English"
+   ]
+  ]
  }
 }

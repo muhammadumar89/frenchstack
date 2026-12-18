@@ -76,6 +76,16 @@ One machine at the site
 
 A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly. 
 
+- 
+
+Local model 
+
+### Timestral 
+
+CPU or GPU, at the site 
+
+A forecast means little until it is tied to the thing it measures. Hyper Ontology gives every series its asset, its site and the rules that apply when it leaves its range. 
+
 Every model we deploy 
 
 /0.1 

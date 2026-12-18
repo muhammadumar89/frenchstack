@@ -18,6 +18,8 @@ Mistral Small 4 Mistral AI France Frontier One server, sized with you March 2026
 
 Ministral 3 Mistral AI France Local One machine at the site December 2025 
 
+Timestral Mistral AI France Local CPU or GPU, at the site October 2026 
+
 Mistral's open weight models come first on French Stack. Other European and American models are added where they fit. Facts read on 17 December 2026. The release record §02 Where it runs 
 
 ## Compute in France, in your own name. 
