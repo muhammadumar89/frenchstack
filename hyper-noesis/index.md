@@ -68,6 +68,16 @@ Small 4 ships under Apache 2.0 with open weights, so nothing stands between Hype
 
 - 
 
+Frontier model 
+
+### Mistral Medium 3.5 
+
+A server node with several data centre GPUs 
+
+Medium 3.5 ships its weights under a modified MIT licence, so read it first. Hyper Noesis works on the weights you hold and on any model Hyper Engram distills. 
+
+- 
+
 Local model 
 
 ### Ministral 3 

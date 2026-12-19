@@ -68,6 +68,16 @@ Small 4 unifies instruction, reasoning and coding in one model, so Hyper Pragma 
 
 - 
 
+Frontier model 
+
+### Mistral Medium 3.5 
+
+A server node with several data centre GPUs 
+
+Medium 3.5 sets its reasoning effort per request, so Hyper Pragma answers a quick lookup without reasoning and turns reasoning on for a long agentic run, on the same weights. 
+
+- 
+
 Local model 
 
 ### Ministral 3 

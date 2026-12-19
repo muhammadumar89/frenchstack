@@ -12,6 +12,8 @@ Added Model Maker Maker's release Source
 
 17 December 2026 Mistral Small 4 Mistral AI March 2026 Mistral's model catalogue 
 
+19 December 2026 Mistral Medium 3.5 Mistral AI 2026 Mistral Medium 3.5 model card 
+
 17 December 2026 Ministral 3 Mistral AI December 2025 Mistral's model catalogue 
 
 18 December 2026 Timestral Mistral AI October 2026 Timestral 209M model card 

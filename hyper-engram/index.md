@@ -68,6 +68,16 @@ Corrections made on everyday work are the densest signal you have. Hyper Engram 
 
 - 
 
+Frontier model 
+
+### Mistral Medium 3.5 
+
+A server node with several data centre GPUs 
+
+Every plan Medium 3.5 drafts and every correction a person makes is kept. That record is the teaching material for the model you will own. 
+
+- 
+
 Local model 
 
 ### Ministral 3 

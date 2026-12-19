@@ -68,6 +68,16 @@ Small 4 reads images as well as text. Each picture arrives tied to the object it
 
 - 
 
+Frontier model 
+
+### Mistral Medium 3.5 
+
+A server node with several data centre GPUs 
+
+With a context window of 256,000 tokens, Medium 3.5 reads a large slice of the ontology and the records it points to in one pass, so an agent sees the rule and the evidence together. 
+
+- 
+
 Local model 
 
 ### Ministral 3 

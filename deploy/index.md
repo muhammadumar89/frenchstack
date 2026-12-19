@@ -16,6 +16,8 @@ Mistral Large 4 Mistral AI France Frontier A server node with several data centr
 
 Mistral Small 4 Mistral AI France Frontier One server, sized with you March 2026 
 
+Mistral Medium 3.5 Mistral AI France Frontier A server node with several data centre GPUs 2026 
+
 Ministral 3 Mistral AI France Local One machine at the site December 2025 
 
 Timestral Mistral AI France Local CPU or GPU, at the site October 2026 

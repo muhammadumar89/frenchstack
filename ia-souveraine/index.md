@@ -82,7 +82,7 @@ Talents Les ingénieurs qui construisent et modifient chaque couche Les ingénie
 
 ## Mistral en tête, déployé chez vous. 
 
-French Stack déploie d'abord les modèles à poids ouverts de Mistral, du plus grand au plus petit. Mistral Large 4 Mistral Small 4 Ministral 3 Timestral Tous les modèles que nous déployons 
+French Stack déploie d'abord les modèles à poids ouverts de Mistral, du plus grand au plus petit. Mistral Large 4 Mistral Small 4 Mistral Medium 3.5 Ministral 3 Timestral Tous les modèles que nous déployons 
 
 Hyper Anthologies · La plateforme des poids ouverts français 
 
