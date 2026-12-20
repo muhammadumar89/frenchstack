@@ -331,6 +331,10 @@
     "The definition, version 1.0"
    ],
    [
+    "/french-sovereign-ai/glossary/",
+    "The glossary, twelve terms"
+   ],
+   [
     "/blog/",
     "The blog"
    ]
@@ -449,6 +453,10 @@
    [
     "/ia-souveraine/definition/",
     "La définition, version 1.0"
+   ],
+   [
+    "/ia-souveraine/glossaire/",
+    "Le glossaire, douze termes"
    ]
   ]
  },
@@ -465,6 +473,10 @@
    [
     "/french-sovereign-ai/definition/",
     "/ia-souveraine/definition/"
+   ],
+   [
+    "/french-sovereign-ai/glossary/",
+    "/ia-souveraine/glossaire/"
    ]
   ]
  },
@@ -808,5 +820,157 @@
     "The definition in English"
    ]
   ]
+ },
+ "glossary": {
+  "path": "/french-sovereign-ai/glossary/",
+  "title": "French Sovereign AI Glossary: Twelve Terms | French Stack",
+  "desc": "Twelve terms of French sovereign AI, each in one sentence: open weight models, weights, hosting in France, ontology, agents, memory and more.",
+  "kicker": "The glossary",
+  "h1": "French sovereign AI, in twelve terms.",
+  "lead": "Each term in one sentence, as French Stack uses it. Cite any of them; each carries its own anchor.",
+  "set_name": "French sovereign AI glossary",
+  "date": "2026-12-20",
+  "terms": [
+   [
+    "Sovereign AI",
+    "AI an organisation owns end to end: open weight models it holds, on hardware it controls, with records under its own law and a named person deciding."
+   ],
+   [
+    "Open weight model",
+    "A model whose trained weights are published, so an organisation can hold a copy and run it on its own hardware."
+   ],
+   [
+    "Weights",
+    "The numbers a model learned in training; whoever holds them can run the model without the maker."
+   ],
+   [
+    "Hosting in France",
+    "Running the weights on hardware physically in France, owned or controlled by the organisation, on premises or in a French data centre."
+   ],
+   [
+    "Air gapped",
+    "Running with no network path out, so no data and no request leaves the site."
+   ],
+   [
+    "Ontology",
+    "The operation written down as code: every asset, person, rule and decision as linked objects the organisation owns."
+   ],
+   [
+    "Agent",
+    "Software that reads the ontology, drafts an action under the organisation's rules and routes it to a named person to approve."
+   ],
+   [
+    "Named approver",
+    "The person in the organisation who approves each decision that matters, with every approval kept on the record."
+   ],
+   [
+    "Memory",
+    "What the system keeps from operation: every draft, approval and correction, held by the organisation and used only for its own models."
+   ],
+   [
+    "Distillation",
+    "Training an organisation's own smaller model from the decisions its larger models and people made, so it owns the skill in its weights."
+   ],
+   [
+    "Inspection",
+    "Reading inside the weights an organisation holds, to see what the model judges with."
+   ],
+   [
+    "Deployment",
+    "Loading a model on hardware the organisation holds, with the ontology, agents and memory above it, until the organisation runs it itself."
+   ]
+  ],
+  "next": [
+   [
+    "/french-sovereign-ai/",
+    "French sovereign AI"
+   ],
+   [
+    "/french-sovereign-ai/definition/",
+    "The definition, version 1.0"
+   ],
+   [
+    "/ia-souveraine/glossaire/",
+    "Le glossaire en français"
+   ]
+  ],
+  "l2": "The terms",
+  "h2": "Twelve terms, <em>one sentence each.</em>"
+ },
+ "glossary_fr": {
+  "path": "/ia-souveraine/glossaire/",
+  "title": "Glossaire de l'IA souveraine : douze termes | French Stack",
+  "desc": "Douze termes de l'IA souveraine en France, chacun en une phrase : poids ouverts, hébergement en France, ontologie, agents, mémoire et plus encore.",
+  "kicker": "Le glossaire",
+  "h1": "L'IA souveraine, en douze termes.",
+  "lead": "Chaque terme en une phrase, tel que French Stack l'emploie. Citez celui qu'il vous faut ; chacun a sa propre ancre.",
+  "set_name": "Glossaire de l'IA souveraine",
+  "date": "2026-12-20",
+  "terms": [
+   [
+    "IA souveraine",
+    "Une IA qu'une organisation possède de bout en bout : des modèles à poids ouverts qu'elle détient, sur du matériel qu'elle contrôle, des données sous son droit et une personne nommée qui décide."
+   ],
+   [
+    "Modèle à poids ouverts",
+    "Un modèle dont les poids entraînés sont publiés, si bien qu'une organisation peut en détenir une copie et le faire tourner sur son propre matériel."
+   ],
+   [
+    "Poids",
+    "Les nombres qu'un modèle a appris pendant son entraînement ; qui les détient peut faire tourner le modèle sans son éditeur."
+   ],
+   [
+    "Hébergement en France",
+    "Faire tourner les poids sur du matériel situé en France, possédé ou contrôlé par l'organisation, sur site ou dans un centre de données français."
+   ],
+   [
+    "Isolé du réseau",
+    "Fonctionner sans aucune connexion vers l'extérieur, si bien qu'aucune donnée ni aucune requête ne quitte le site."
+   ],
+   [
+    "Ontologie",
+    "L'activité écrite sous forme de code : chaque actif, personne, règle et décision comme objets liés que l'organisation possède."
+   ],
+   [
+    "Agent",
+    "Un logiciel qui lit l'ontologie, prépare une action selon les règles de l'organisation et la soumet à une personne nommée pour approbation."
+   ],
+   [
+    "Approbateur nommé",
+    "La personne de l'organisation qui approuve chaque décision qui compte, chaque approbation restant tracée."
+   ],
+   [
+    "Mémoire",
+    "Ce que le système garde de l'activité : chaque brouillon, approbation et correction, détenus par l'organisation et utilisés pour ses seuls modèles."
+   ],
+   [
+    "Distillation",
+    "Entraîner un modèle plus petit propre à l'organisation à partir des décisions de ses grands modèles et de ses équipes, pour qu'elle possède ce savoir dans ses poids."
+   ],
+   [
+    "Inspection",
+    "Lire à l'intérieur des poids que l'organisation détient, pour voir sur quoi le modèle fonde son jugement."
+   ],
+   [
+    "Déploiement",
+    "Installer un modèle sur du matériel que l'organisation détient, avec l'ontologie, les agents et la mémoire au dessus, jusqu'à ce qu'elle l'exploite elle même."
+   ]
+  ],
+  "next": [
+   [
+    "/ia-souveraine/",
+    "L'IA souveraine en France"
+   ],
+   [
+    "/ia-souveraine/definition/",
+    "La définition, version 1.0"
+   ],
+   [
+    "/french-sovereign-ai/glossary/",
+    "The glossary in English"
+   ]
+  ],
+  "l2": "Les termes",
+  "h2": "Douze termes, <em>une phrase chacun.</em>"
  }
 }

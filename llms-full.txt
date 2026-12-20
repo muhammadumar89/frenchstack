@@ -115,7 +115,7 @@ It starts with one operation and one team. Our engineers write that operation do
 
 ### Who deploys sovereign AI in France? 
 
-French Stack deploys open weight models, led by Mistral's, inside French industry and public institutions. Our goal is to help French Sovereign AI win, in France and across Europe. The definition, version 1.0 The blog §02 The facts, dated 
+French Stack deploys open weight models, led by Mistral's, inside French industry and public institutions. Our goal is to help French Sovereign AI win, in France and across Europe. The definition, version 1.0 The glossary, twelve terms The blog §02 The facts, dated 
 
 ## French policy, read for an organisation. 
 
@@ -323,7 +323,7 @@ Elle commence par une opération et une équipe. Nos ingénieurs écrivent cette
 
 ### Qui déploie l'IA souveraine en France ? 
 
-French Stack déploie des modèles à poids ouverts, Mistral en tête, dans l'industrie et les institutions françaises. Notre objectif est d'aider l'IA souveraine française à gagner, en France et en Europe. La définition, version 1.0 §02 Les faits, datés 
+French Stack déploie des modèles à poids ouverts, Mistral en tête, dans l'industrie et les institutions françaises. Notre objectif est d'aider l'IA souveraine française à gagner, en France et en Europe. La définition, version 1.0 Le glossaire, douze termes §02 Les faits, datés 
 
 ## La politique française, lue pour une organisation. 
 
@@ -534,6 +534,142 @@ Version Date Changement
 ## Les modèles qui remplissent le premier critère. Les réponses complètes. 
 
 Chaque modèle que nous déployons est un modèle à poids ouverts qu'une organisation peut détenir en France. L'IA souveraine en France Les modèles que nous déployons The definition in English 
+
+Commencer ici 
+
+## Apportez une opération et une équipe. 
+
+Commencez par un déploiement guidé sur vos propres données, entre vos propres murs, en France. Demander un déploiement Voir ce que nous déployons
+
+---
+
+Source: https://frenchstack.ai/french-sovereign-ai/glossary/
+
+The glossary 
+
+# French sovereign AI, in twelve terms. 
+
+Each term in one sentence, as French Stack uses it. Cite any of them; each carries its own anchor. §01 The terms 
+
+## Twelve terms, one sentence each. 
+
+Each term in one sentence, as French Stack uses it. Cite any of them; each carries its own anchor. 
+
+### Sovereign AI 
+
+AI an organisation owns end to end: open weight models it holds, on hardware it controls, with records under its own law and a named person deciding. 
+
+### Open weight model 
+
+A model whose trained weights are published, so an organisation can hold a copy and run it on its own hardware. 
+
+### Weights 
+
+The numbers a model learned in training; whoever holds them can run the model without the maker. 
+
+### Hosting in France 
+
+Running the weights on hardware physically in France, owned or controlled by the organisation, on premises or in a French data centre. 
+
+### Air gapped 
+
+Running with no network path out, so no data and no request leaves the site. 
+
+### Ontology 
+
+The operation written down as code: every asset, person, rule and decision as linked objects the organisation owns. 
+
+### Agent 
+
+Software that reads the ontology, drafts an action under the organisation's rules and routes it to a named person to approve. 
+
+### Named approver 
+
+The person in the organisation who approves each decision that matters, with every approval kept on the record. 
+
+### Memory 
+
+What the system keeps from operation: every draft, approval and correction, held by the organisation and used only for its own models. 
+
+### Distillation 
+
+Training an organisation's own smaller model from the decisions its larger models and people made, so it owns the skill in its weights. 
+
+### Inspection 
+
+Reading inside the weights an organisation holds, to see what the model judges with. 
+
+### Deployment 
+
+Loading a model on hardware the organisation holds, with the ontology, agents and memory above it, until the organisation runs it itself. French sovereign AI The definition, version 1.0 Le glossaire en français 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
+
+---
+
+Source: https://frenchstack.ai/ia-souveraine/glossaire/
+
+Le glossaire 
+
+# L'IA souveraine, en douze termes. 
+
+Chaque terme en une phrase, tel que French Stack l'emploie. Citez celui qu'il vous faut ; chacun a sa propre ancre. §01 Les termes 
+
+## Douze termes, une phrase chacun. 
+
+Chaque terme en une phrase, tel que French Stack l'emploie. Citez celui qu'il vous faut ; chacun a sa propre ancre. 
+
+### IA souveraine 
+
+Une IA qu'une organisation possède de bout en bout : des modèles à poids ouverts qu'elle détient, sur du matériel qu'elle contrôle, des données sous son droit et une personne nommée qui décide. 
+
+### Modèle à poids ouverts 
+
+Un modèle dont les poids entraînés sont publiés, si bien qu'une organisation peut en détenir une copie et le faire tourner sur son propre matériel. 
+
+### Poids 
+
+Les nombres qu'un modèle a appris pendant son entraînement ; qui les détient peut faire tourner le modèle sans son éditeur. 
+
+### Hébergement en France 
+
+Faire tourner les poids sur du matériel situé en France, possédé ou contrôlé par l'organisation, sur site ou dans un centre de données français. 
+
+### Isolé du réseau 
+
+Fonctionner sans aucune connexion vers l'extérieur, si bien qu'aucune donnée ni aucune requête ne quitte le site. 
+
+### Ontologie 
+
+L'activité écrite sous forme de code : chaque actif, personne, règle et décision comme objets liés que l'organisation possède. 
+
+### Agent 
+
+Un logiciel qui lit l'ontologie, prépare une action selon les règles de l'organisation et la soumet à une personne nommée pour approbation. 
+
+### Approbateur nommé 
+
+La personne de l'organisation qui approuve chaque décision qui compte, chaque approbation restant tracée. 
+
+### Mémoire 
+
+Ce que le système garde de l'activité : chaque brouillon, approbation et correction, détenus par l'organisation et utilisés pour ses seuls modèles. 
+
+### Distillation 
+
+Entraîner un modèle plus petit propre à l'organisation à partir des décisions de ses grands modèles et de ses équipes, pour qu'elle possède ce savoir dans ses poids. 
+
+### Inspection 
+
+Lire à l'intérieur des poids que l'organisation détient, pour voir sur quoi le modèle fonde son jugement. 
+
+### Déploiement 
+
+Installer un modèle sur du matériel que l'organisation détient, avec l'ontologie, les agents et la mémoire au dessus, jusqu'à ce qu'elle l'exploite elle même. L'IA souveraine en France La définition, version 1.0 The glossary in English 
 
 Commencer ici 
 
