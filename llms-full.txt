@@ -177,7 +177,7 @@ Talent The engineers who build and change every layer The organisation's own eng
 
 ## Mistral first, deployed where you are. 
 
-French Stack deploys Mistral's open weight models first, from the largest to the smallest. Mistral Large 4 Mistral Small 4 Mistral Medium 3.5 Ministral 3 Timestral Every model we deploy 
+French Stack deploys Mistral's open weight models first, from the largest to the smallest. Mistral 5 Nano (NemoChonk Nano 95B, preview) Mistral Large 4 Mistral Small 4 Mistral Medium 3.5 Ministral 3 Timestral Every model we deploy 
 
 Hyper Anthologies · The platform for French open weights 
 
@@ -385,7 +385,7 @@ Talents Les ingénieurs qui construisent et modifient chaque couche Les ingénie
 
 ## Mistral en tête, déployé chez vous. 
 
-French Stack déploie d'abord les modèles à poids ouverts de Mistral, du plus grand au plus petit. Mistral Large 4 Mistral Small 4 Mistral Medium 3.5 Ministral 3 Timestral Tous les modèles que nous déployons 
+French Stack déploie d'abord les modèles à poids ouverts de Mistral, du plus grand au plus petit. Mistral 5 Nano (NemoChonk Nano 95B, preview) Mistral Large 4 Mistral Small 4 Mistral Medium 3.5 Ministral 3 Timestral Tous les modèles que nous déployons 
 
 Hyper Anthologies · La plateforme des poids ouverts français 
 
@@ -676,6 +676,152 @@ Commencer ici
 ## Apportez une opération et une équipe. 
 
 Commencez par un déploiement guidé sur vos propres données, entre vos propres murs, en France. Demander un déploiement Voir ce que nous déployons
+
+---
+
+Source: https://frenchstack.ai/deploy/nemochonk-nano/
+
+Deploy · Frontier model 
+
+# Mistral 5 Nano (NemoChonk Nano 95B, preview), deployed inside your walls. 
+
+Mistral 5 Nano is the preview of Mistral AI's NemoChonk family, published on Hugging Face on 16 December 2026: a mixture of experts model that Mistral says is the first it pretrained jointly with NVIDIA. It reads text and images and writes text. §01 The model 
+
+## What Mistral 5 Nano (NemoChonk Nano 95B, preview) is, from its maker. 
+
+Every fact below is read from the maker's own page and linked. 
+
+### Maker and origin 
+
+Mistral AI. Origin: France. 
+
+### Size 
+
+95.2 billion parameters in total, 6.7 billion active for each token, and a context window of 1 million tokens, with reasoning effort set per request at low, high or max. 
+
+### Licence 
+
+Mistral 5 Ecosystem Open Weight License, as stated on the model card. 
+
+Read on 20 December 2026: Mistral's model card §02 Hardware 
+
+## What it runs on. 
+
+The maker's card lists one H100 or one H200 at FP8, with the checkpoint in MXFP4, served through the vLLM fork Mistral maintains for this release. §03 Environments 
+
+## Where we deploy it. 
+
+Three environments, all of them yours. The organisation chooses, and the weights never leave it. 
+
+### On premises 
+
+In your own server room, on servers you own. 
+
+### Air gapped 
+
+No network path out. Updates are carried in and checked by you. 
+
+### In country data centre 
+
+A hall in France, under a contract in your own name. §04 The deployment design 
+
+## The stack above Mistral 5 Nano (NemoChonk Nano 95B, preview). 
+
+A model alone runs nothing. This is how the four platforms of Hyper Anthologies sit on Mistral 5 Nano (NemoChonk Nano 95B, preview) inside your organisation. 
+
+### Hyper Ontology and Mistral 5 Nano (NemoChonk Nano 95B, preview) 
+
+With a context window of 1 million tokens, Nano can read a large part of the ontology and the records behind it in one pass, so every answer is grounded in what the organisation has written down. 
+
+### Hyper Pragma and Mistral 5 Nano (NemoChonk Nano 95B, preview) 
+
+Mistral 5 Nano is a frontier model that fits on one GPU, so Hyper Pragma can put frontier work in the organisation's own room and set reasoning effort per task: low for routing, max for the plans a person must approve. 
+
+### Hyper Engram and Mistral 5 Nano (NemoChonk Nano 95B, preview) 
+
+Every draft Nano writes and every correction a person makes is kept. With only 6.7 billion active parameters, it is cheap enough to run on every case, so the record grows fast. 
+
+### Hyper Noesis and Mistral 5 Nano (NemoChonk Nano 95B, preview) 
+
+The weights are open and run on one GPU the organisation holds, so Hyper Noesis can inspect the model on the same machine that serves it. Hyper Pragma Hyper Ontology Hyper Engram Hyper Noesis §05 Steps and timeline 
+
+## Ninety days, one operation. 
+
+We deploy as a managed engagement. Our engineers work inside your environment with yours. 
+
+- 
+
+Weeks 1 to 2 
+
+### Simulate 
+
+We model one operation in Hyper Praxis and agree the measure with you before anything is installed. 
+
+- 
+
+Weeks 2 to 4 
+
+### Install 
+
+We load Mistral 5 Nano (NemoChonk Nano 95B, preview) on hardware you hold and prove that no call leaves your boundary. 
+
+- 
+
+Weeks 3 to 6 
+
+### Write the ontology 
+
+Our engineers sit with yours and write the operation down in Hyper Ontology. 
+
+- 
+
+Weeks 6 to 12 
+
+### Run the agents 
+
+Hyper Pragma agents draft on Mistral 5 Nano (NemoChonk Nano 95B, preview). A named named person at the organisation approves every action that matters. 
+
+- 
+
+Day 90 
+
+### Measure and hand over 
+
+The operation is measured against its own baseline, and you hold everything that was built. §06 Indicative cost 
+
+## What you pay for, in public figures. 
+
+Open weights change the bill: you pay for hardware, power and the work, with no token meter on your own servers. 
+
+The weights are downloadable under the licence on the model card. The model card 
+
+NVIDIA describes the H100 on its own page; ask your hardware vendor for its current price. NVIDIA's H100 page 
+
+Servers are quoted by your hardware vendor against the hardware above. Our fee is quoted for each deployment, for one operation at a time. §07 Run it locally 
+
+## The same stack, on one machine. 
+
+Mistral 5 Nano is a frontier model on one GPU: one server in the organisation's own room, no cloud, no network path out. §08 What you hold 
+
+## On the last day, it is all yours. 
+
+Nothing built from your operation belongs to a vendor. 
+
+The weights of Mistral 5 Nano (NemoChonk Nano 95B, preview), on your own hardware. 
+
+The ontology of the operation, as code in your own repository. 
+
+The agents, their rules and the record of every action. 
+
+The memory, and any weights distilled from it. 
+
+The means to inspect and correct what the model has learned. Request this deployment Every model we deploy 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in France. Request a deployment See what we deploy
 
 ---
 
@@ -1413,6 +1559,8 @@ Each model has its own page: the hardware, the environments, the stack above it,
 
 Model Maker Origin Track Runs on Released 
 
+Mistral 5 Nano (NemoChonk Nano 95B, preview) Mistral AI France Frontier One H100 or one H200 16 December 2026 (preview) 
+
 Mistral Large 4 Mistral AI France Frontier A server node with several data centre GPUs 29 October 2026 
 
 Mistral Small 4 Mistral AI France Frontier One server, sized with you March 2026 
@@ -1497,6 +1645,8 @@ When a new open weight model ships, French Stack reads the maker's page, works o
 
 Added Model Maker Maker's release Source 
 
+20 December 2026 Mistral 5 Nano (NemoChonk Nano 95B, preview) Mistral AI 16 December 2026 (preview) Mistral's model card 
+
 17 December 2026 Mistral Large 4 Mistral AI 29 October 2026 Mistral's announcement 
 
 17 December 2026 Mistral Small 4 Mistral AI March 2026 Mistral's model catalogue 
@@ -1543,7 +1693,7 @@ How it works
 
 ## Agents that run the operation, and learn from every run. 
 
-Hyper Pragma puts Mistral Large 4 to work as agents that read your ontology, take governed actions and get better after every run. 
+Hyper Pragma puts Mistral 5 Nano (NemoChonk Nano 95B, preview) to work as agents that read your ontology, take governed actions and get better after every run. 
 
 - A 
 
@@ -1564,6 +1714,16 @@ The model stack
 ## How French open weight models fit Hyper Pragma. 
 
 Each model we deploy is served differently, because each one is different. This is the deployment design for the models on French Stack today. 
+
+- 
+
+Frontier model 
+
+### Mistral 5 Nano (NemoChonk Nano 95B, preview) 
+
+One H100 or one H200 
+
+Mistral 5 Nano is a frontier model that fits on one GPU, so Hyper Pragma can put frontier work in the organisation's own room and set reasoning effort per task: low for routing, max for the plans a person must approve. 
 
 - 
 
@@ -1635,7 +1795,7 @@ The rules travel with the agent. Every agent carries the same rules, enforced on
 
 - A 
 
-Mistral Large 4 takes the long reasoning in the data centre. Ministral 3 runs on one machine at the site. 
+Mistral 5 Nano (NemoChonk Nano 95B, preview) takes the long reasoning in the data centre. Ministral 3 runs on one machine at the site. 
 
 - B 
 
@@ -1743,7 +1903,7 @@ Kinetics: the rules you set decide which actions are possible at each moment.
 
 - C 
 
-Together they are the context Mistral Large 4 reads before it does anything inside your organisation. 
+Together they are the context Mistral 5 Nano (NemoChonk Nano 95B, preview) reads before it does anything inside your organisation. 
 
 Illustrative screen. Operation shown: rail maintenance window. 
 
@@ -1752,6 +1912,16 @@ The model stack
 ## How French open weight models fit Hyper Ontology. 
 
 Each model we deploy is served differently, because each one is different. This is the deployment design for the models on French Stack today. 
+
+- 
+
+Frontier model 
+
+### Mistral 5 Nano (NemoChonk Nano 95B, preview) 
+
+One H100 or one H200 
+
+With a context window of 1 million tokens, Nano can read a large part of the ontology and the records behind it in one pass, so every answer is grounded in what the organisation has written down. 
 
 - 
 
@@ -1945,6 +2115,16 @@ Each model we deploy is served differently, because each one is different. This 
 
 Frontier model 
 
+### Mistral 5 Nano (NemoChonk Nano 95B, preview) 
+
+One H100 or one H200 
+
+Every draft Nano writes and every correction a person makes is kept. With only 6.7 billion active parameters, it is cheap enough to run on every case, so the record grows fast. 
+
+- 
+
+Frontier model 
+
 ### Mistral Large 4 
 
 A server node with several data centre GPUs 
@@ -2023,7 +2203,7 @@ Nothing learned from your operation leaves France.
 
 - A 
 
-Mistral Large 4 does the work first, and every correction is kept. 
+Mistral 5 Nano (NemoChonk Nano 95B, preview) does the work first, and every correction is kept. 
 
 - B 
 
@@ -2128,6 +2308,16 @@ The model stack
 ## How French open weight models fit Hyper Noesis. 
 
 Each model we deploy is served differently, because each one is different. This is the deployment design for the models on French Stack today. 
+
+- 
+
+Frontier model 
+
+### Mistral 5 Nano (NemoChonk Nano 95B, preview) 
+
+One H100 or one H200 
+
+The weights are open and run on one GPU the organisation holds, so Hyper Noesis can inspect the model on the same machine that serves it. 
 
 - 
 

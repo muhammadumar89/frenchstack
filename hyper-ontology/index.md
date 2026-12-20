@@ -36,7 +36,7 @@ Kinetics: the rules you set decide which actions are possible at each moment.
 
 - C 
 
-Together they are the context Mistral Large 4 reads before it does anything inside your organisation. 
+Together they are the context Mistral 5 Nano (NemoChonk Nano 95B, preview) reads before it does anything inside your organisation. 
 
 Illustrative screen. Operation shown: rail maintenance window. 
 
@@ -45,6 +45,16 @@ The model stack
 ## How French open weight models fit Hyper Ontology. 
 
 Each model we deploy is served differently, because each one is different. This is the deployment design for the models on French Stack today. 
+
+- 
+
+Frontier model 
+
+### Mistral 5 Nano (NemoChonk Nano 95B, preview) 
+
+One H100 or one H200 
+
+With a context window of 1 million tokens, Nano can read a large part of the ontology and the records behind it in one pass, so every answer is grounded in what the organisation has written down. 
 
 - 
 

@@ -50,6 +50,16 @@ Each model we deploy is served differently, because each one is different. This 
 
 Frontier model 
 
+### Mistral 5 Nano (NemoChonk Nano 95B, preview) 
+
+One H100 or one H200 
+
+The weights are open and run on one GPU the organisation holds, so Hyper Noesis can inspect the model on the same machine that serves it. 
+
+- 
+
+Frontier model 
+
 ### Mistral Large 4 
 
 A server node with several data centre GPUs 

@@ -82,7 +82,7 @@ Talent The engineers who build and change every layer The organisation's own eng
 
 ## Mistral first, deployed where you are. 
 
-French Stack deploys Mistral's open weight models first, from the largest to the smallest. Mistral Large 4 Mistral Small 4 Mistral Medium 3.5 Ministral 3 Timestral Every model we deploy 
+French Stack deploys Mistral's open weight models first, from the largest to the smallest. Mistral 5 Nano (NemoChonk Nano 95B, preview) Mistral Large 4 Mistral Small 4 Mistral Medium 3.5 Ministral 3 Timestral Every model we deploy 
 
 Hyper Anthologies · The platform for French open weights 
 

@@ -12,6 +12,8 @@ Each model has its own page: the hardware, the environments, the stack above it,
 
 Model Maker Origin Track Runs on Released 
 
+Mistral 5 Nano (NemoChonk Nano 95B, preview) Mistral AI France Frontier One H100 or one H200 16 December 2026 (preview) 
+
 Mistral Large 4 Mistral AI France Frontier A server node with several data centre GPUs 29 October 2026 
 
 Mistral Small 4 Mistral AI France Frontier One server, sized with you March 2026 

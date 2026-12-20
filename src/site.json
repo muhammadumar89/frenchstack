@@ -544,6 +544,36 @@
  },
  "models": [
   {
+   "slug": "nemochonk-nano",
+   "name": "Mistral 5 Nano (NemoChonk Nano 95B, preview)",
+   "maker": "Mistral AI",
+   "origin": "France",
+   "tier": "Frontier",
+   "released": "16 December 2026 (preview)",
+   "what": "Mistral 5 Nano is the preview of Mistral AI's NemoChonk family, published on Hugging Face on 16 December 2026: a mixture of experts model that Mistral says is the first it pretrained jointly with NVIDIA. It reads text and images and writes text.",
+   "size": "95.2 billion parameters in total, 6.7 billion active for each token, and a context window of 1 million tokens, with reasoning effort set per request at low, high or max.",
+   "licence": "Mistral 5 Ecosystem Open Weight License, as stated on the model card.",
+   "hardware": "The maker's card lists one H100 or one H200 at FP8, with the checkpoint in MXFP4, served through the vLLM fork Mistral maintains for this release.",
+   "hw_short": "One H100 or one H200",
+   "src": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "src_label": "Mistral's model card",
+   "cost": [
+    [
+     "The weights are downloadable under the licence on the model card.",
+     "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "The model card"
+    ],
+    [
+     "NVIDIA describes the H100 on its own page; ask your hardware vendor for its current price.",
+     "https://www.nvidia.com/en-us/data-center/h100/",
+     "NVIDIA's H100 page"
+    ]
+   ],
+   "local": "Mistral 5 Nano is a frontier model on one GPU: one server in the organisation's own room, no cloud, no network path out.",
+   "read": "20 December 2026",
+   "added": "20 December 2026"
+  },
+  {
    "slug": "mistral-large-4",
    "name": "Mistral Large 4",
    "maker": "Mistral AI",
@@ -667,28 +697,32 @@
    "mistral-small-4": "Small 4 unifies instruction, reasoning and coding in one model, so Hyper Pragma runs most everyday agents on it and keeps the largest model for the hardest work.",
    "ministral-3": "Ministral 3 is built for edge devices, so Hyper Pragma places an agent at the site itself: a depot, a plant or a control room with no link out.",
    "timestral": "Timestral forecasts, it does not converse. Hyper Pragma sends each forecast that leaves its range to an agent on a larger Mistral model, which drafts what to do and routes it to a named engineer.",
-   "mistral-medium-3-5": "Medium 3.5 sets its reasoning effort per request, so Hyper Pragma answers a quick lookup without reasoning and turns reasoning on for a long agentic run, on the same weights."
+   "mistral-medium-3-5": "Medium 3.5 sets its reasoning effort per request, so Hyper Pragma answers a quick lookup without reasoning and turns reasoning on for a long agentic run, on the same weights.",
+   "nemochonk-nano": "Mistral 5 Nano is a frontier model that fits on one GPU, so Hyper Pragma can put frontier work in the organisation's own room and set reasoning effort per task: low for routing, max for the plans a person must approve."
   },
   "ontology": {
    "mistral-large-4": "A context window of 1 million tokens is only useful if the model knows what it is reading. Hyper Ontology hands Large 4 the objects, the links and the legal actions first.",
    "mistral-small-4": "Small 4 reads images as well as text. Each picture arrives tied to the object it shows: the asset, the site, the work order.",
    "ministral-3": "A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly.",
    "timestral": "A forecast means little until it is tied to the thing it measures. Hyper Ontology gives every series its asset, its site and the rules that apply when it leaves its range.",
-   "mistral-medium-3-5": "With a context window of 256,000 tokens, Medium 3.5 reads a large slice of the ontology and the records it points to in one pass, so an agent sees the rule and the evidence together."
+   "mistral-medium-3-5": "With a context window of 256,000 tokens, Medium 3.5 reads a large slice of the ontology and the records it points to in one pass, so an agent sees the rule and the evidence together.",
+   "nemochonk-nano": "With a context window of 1 million tokens, Nano can read a large part of the ontology and the records behind it in one pass, so every answer is grounded in what the organisation has written down."
   },
   "engram": {
    "mistral-large-4": "Every draft Large 4 writes and every correction a person makes is kept. That record is the teaching material for the model you will own.",
    "mistral-small-4": "Corrections made on everyday work are the densest signal you have. Hyper Engram keeps every one of them.",
    "ministral-3": "The judgment gathered from larger models is distilled into a small model such as Ministral 3, so a site keeps its expertise on one machine.",
    "timestral": "Each time an engineer acts or declines on a forecast, Hyper Engram keeps it, so the next alarm carries what was decided the last time the same pattern came.",
-   "mistral-medium-3-5": "Every plan Medium 3.5 drafts and every correction a person makes is kept. That record is the teaching material for the model you will own."
+   "mistral-medium-3-5": "Every plan Medium 3.5 drafts and every correction a person makes is kept. That record is the teaching material for the model you will own.",
+   "nemochonk-nano": "Every draft Nano writes and every correction a person makes is kept. With only 6.7 billion active parameters, it is cheap enough to run on every case, so the record grows fast."
   },
   "noesis": {
    "mistral-large-4": "Large 4 ships under Mistral's own open weight licence, so read it first. Hyper Noesis works on the weights you hold and on any model Hyper Engram distills.",
    "mistral-small-4": "Small 4 ships under Apache 2.0 with open weights, so nothing stands between Hyper Noesis and the model.",
    "ministral-3": "Ministral 3 ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand.",
    "timestral": "Timestral is small enough to open fully. Hyper Noesis inspects which past readings each forecast leaned on, on weights you hold under their licence.",
-   "mistral-medium-3-5": "Medium 3.5 ships its weights under a modified MIT licence, so read it first. Hyper Noesis works on the weights you hold and on any model Hyper Engram distills."
+   "mistral-medium-3-5": "Medium 3.5 ships its weights under a modified MIT licence, so read it first. Hyper Noesis works on the weights you hold and on any model Hyper Engram distills.",
+   "nemochonk-nano": "The weights are open and run on one GPU the organisation holds, so Hyper Noesis can inspect the model on the same machine that serves it."
   }
  },
  "blog": {

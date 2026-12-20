@@ -50,6 +50,16 @@ Each model we deploy is served differently, because each one is different. This 
 
 Frontier model 
 
+### Mistral 5 Nano (NemoChonk Nano 95B, preview) 
+
+One H100 or one H200 
+
+Every draft Nano writes and every correction a person makes is kept. With only 6.7 billion active parameters, it is cheap enough to run on every case, so the record grows fast. 
+
+- 
+
+Frontier model 
+
 ### Mistral Large 4 
 
 A server node with several data centre GPUs 
@@ -128,7 +138,7 @@ Nothing learned from your operation leaves France.
 
 - A 
 
-Mistral Large 4 does the work first, and every correction is kept. 
+Mistral 5 Nano (NemoChonk Nano 95B, preview) does the work first, and every correction is kept. 
 
 - B 
 

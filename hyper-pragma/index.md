@@ -24,7 +24,7 @@ How it works
 
 ## Agents that run the operation, and learn from every run. 
 
-Hyper Pragma puts Mistral Large 4 to work as agents that read your ontology, take governed actions and get better after every run. 
+Hyper Pragma puts Mistral 5 Nano (NemoChonk Nano 95B, preview) to work as agents that read your ontology, take governed actions and get better after every run. 
 
 - A 
 
@@ -45,6 +45,16 @@ The model stack
 ## How French open weight models fit Hyper Pragma. 
 
 Each model we deploy is served differently, because each one is different. This is the deployment design for the models on French Stack today. 
+
+- 
+
+Frontier model 
+
+### Mistral 5 Nano (NemoChonk Nano 95B, preview) 
+
+One H100 or one H200 
+
+Mistral 5 Nano is a frontier model that fits on one GPU, so Hyper Pragma can put frontier work in the organisation's own room and set reasoning effort per task: low for routing, max for the plans a person must approve. 
 
 - 
 
@@ -116,7 +126,7 @@ The rules travel with the agent. Every agent carries the same rules, enforced on
 
 - A 
 
-Mistral Large 4 takes the long reasoning in the data centre. Ministral 3 runs on one machine at the site. 
+Mistral 5 Nano (NemoChonk Nano 95B, preview) takes the long reasoning in the data centre. Ministral 3 runs on one machine at the site. 
 
 - B 
 
