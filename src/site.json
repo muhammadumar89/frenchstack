@@ -337,6 +337,10 @@
    [
     "/blog/",
     "The blog"
+   ],
+   [
+    "/french-sovereign-ai/which-mistral-model/",
+    "Which Mistral model fits"
    ]
   ]
  },
@@ -457,6 +461,10 @@
    [
     "/ia-souveraine/glossaire/",
     "Le glossaire, douze termes"
+   ],
+   [
+    "/ia-souveraine/quel-modele-mistral/",
+    "Quel modèle Mistral choisir"
    ]
   ]
  },
@@ -477,6 +485,10 @@
    [
     "/french-sovereign-ai/glossary/",
     "/ia-souveraine/glossaire/"
+   ],
+   [
+    "/french-sovereign-ai/which-mistral-model/",
+    "/ia-souveraine/quel-modele-mistral/"
    ]
   ]
  },
@@ -1006,5 +1018,317 @@
   ],
   "l2": "Les termes",
   "h2": "Douze termes, <em>une phrase chacun.</em>"
+ },
+ "chooser": {
+  "path": "/french-sovereign-ai/which-mistral-model/",
+  "title": "Which Mistral Model to Deploy | French Stack",
+  "desc": "Which Mistral open weight model fits your operation: four questions on the work, the hardware you hold, the input and the place, answered in your browser.",
+  "kicker": "Choose a model",
+  "h1": "Which Mistral model fits your operation.",
+  "lead": "Four questions on the work, the hardware you hold, the longest input and where it runs. The answer points to one Mistral open weight model on our Deploy pages, with the reason from its own facts.",
+  "l2": "The questions",
+  "h2": "Four answers, <em>one model.</em>",
+  "q_lead": "Everything runs in your browser and nothing is sent. When you ask for a deployment, the request arrives with the model already named.",
+  "qs": [
+   [
+    "op",
+    "The work",
+    [
+     [
+      "text",
+      "Reading, drafting and answering on documents and records"
+     ],
+     [
+      "forecast",
+      "Forecasting the next readings of a meter, pump or line"
+     ]
+    ]
+   ],
+   [
+    "hw",
+    "The hardware you hold",
+    [
+     [
+      "one",
+      "One server with one data centre GPU"
+     ],
+     [
+      "node",
+      "A server node with several data centre GPUs"
+     ],
+     [
+      "device",
+      "A workstation or a device at the site"
+     ],
+     [
+      "cpu",
+      "Ordinary servers with no GPU"
+     ]
+    ]
+   ],
+   [
+    "ctx",
+    "The longest input",
+    [
+     [
+      "short",
+      "A few documents at a time"
+     ],
+     [
+      "long",
+      "Whole case files, contracts or code bases in one request"
+     ]
+    ]
+   ],
+   [
+    "where",
+    "Where it runs",
+    [
+     [
+      "room",
+      "In your server room or data centre in France"
+     ],
+     [
+      "site",
+      "At the site itself, beside the equipment"
+     ]
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    {
+     "op": "forecast"
+    },
+    "timestral",
+    "Timestral is Mistral's family of time series models: it reads up to 32,768 time steps, forecasts up to 1,024 in one pass, and runs on a CPU or a GPU."
+   ],
+   [
+    {
+     "where": "site"
+    },
+    "ministral-3",
+    "Ministral 3 is built for edge devices and single machines, in sizes of 3, 8 and 14 billion parameters, and reads text and images."
+   ],
+   [
+    {
+     "hw": "device"
+    },
+    "ministral-3",
+    "Ministral 3 is built for edge devices and single machines; the smallest size suits a device at the site, the largest a workstation."
+   ],
+   [
+    {
+     "hw": "cpu"
+    },
+    "ministral-3",
+    "With no GPU, start with the smallest Ministral 3 size, 3 billion parameters, built for single machines."
+   ],
+   [
+    {
+     "hw": "one",
+     "ctx": "long"
+    },
+    "nemochonk-nano",
+    "Mistral 5 Nano has a context window of 1 million tokens, and the maker's card lists one H100 or one H200 at FP8."
+   ],
+   [
+    {
+     "hw": "one"
+    },
+    "mistral-small-4",
+    "Mistral Small 4 keeps 6.5 billion parameters active of 119 billion, so it serves many requests from one server, under Apache 2.0."
+   ],
+   [
+    {
+     "hw": "node",
+     "ctx": "long"
+    },
+    "mistral-large-4",
+    "Mistral Large 4 is the flagship, with a context window of 1 million tokens and more than 160 languages."
+   ],
+   [
+    {
+     "hw": "node"
+    },
+    "mistral-medium-3-5",
+    "Mistral Medium 3.5 is one dense set of weights for instruction, reasoning and coding, with a context window of 256,000 tokens."
+   ]
+  ],
+  "out_k": "The model that fits",
+  "open": "Open its Deploy page",
+  "req": "Request this deployment",
+  "start": "Deploy: ",
+  "noscript": "The chooser needs JavaScript. Every Mistral model we deploy is listed on the Deploy page.",
+  "next": [
+   [
+    "/french-sovereign-ai/",
+    "French sovereign AI"
+   ],
+   [
+    "/deploy/",
+    "Every model we deploy"
+   ],
+   [
+    "/french-sovereign-ai/definition/",
+    "The definition, version 1.0"
+   ]
+  ]
+ },
+ "chooser_fr": {
+  "path": "/ia-souveraine/quel-modele-mistral/",
+  "title": "Quel modèle Mistral déployer | French Stack",
+  "desc": "Quel modèle Mistral à poids ouverts convient à votre activité : quatre questions sur le travail, le matériel, l'entrée et le lieu, dans votre navigateur.",
+  "kicker": "Choisir un modèle",
+  "h1": "Quel modèle Mistral convient à votre activité.",
+  "lead": "Quatre questions sur le travail, le matériel que vous détenez, l'entrée la plus longue et le lieu où il tourne. La réponse désigne un modèle Mistral à poids ouverts de nos pages Déployer, avec la raison tirée de ses propres faits.",
+  "l2": "Les questions",
+  "h2": "Quatre réponses, <em>un modèle.</em>",
+  "q_lead": "Tout se passe dans votre navigateur et rien n'est envoyé. Quand vous demandez un déploiement, la demande arrive avec le modèle déjà nommé.",
+  "qs": [
+   [
+    "op",
+    "Le travail",
+    [
+     [
+      "text",
+      "Lire, rédiger et répondre sur des documents et des dossiers"
+     ],
+     [
+      "forecast",
+      "Prévoir les prochaines mesures d'un compteur, d'une pompe ou d'une ligne"
+     ]
+    ]
+   ],
+   [
+    "hw",
+    "Le matériel que vous détenez",
+    [
+     [
+      "one",
+      "Un serveur avec un GPU de centre de données"
+     ],
+     [
+      "node",
+      "Un nœud de serveurs avec plusieurs GPU de centre de données"
+     ],
+     [
+      "device",
+      "Un poste de travail ou un appareil sur le site"
+     ],
+     [
+      "cpu",
+      "Des serveurs ordinaires sans GPU"
+     ]
+    ]
+   ],
+   [
+    "ctx",
+    "L'entrée la plus longue",
+    [
+     [
+      "short",
+      "Quelques documents à la fois"
+     ],
+     [
+      "long",
+      "Des dossiers entiers, des contrats ou du code en une seule requête"
+     ]
+    ]
+   ],
+   [
+    "where",
+    "Où il tourne",
+    [
+     [
+      "room",
+      "Dans votre salle serveurs ou votre centre de données en France"
+     ],
+     [
+      "site",
+      "Sur le site même, à côté des équipements"
+     ]
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    {
+     "op": "forecast"
+    },
+    "timestral",
+    "Timestral est la famille de modèles de séries temporelles de Mistral : il lit jusqu'à 32 768 pas de temps, prévoit jusqu'à 1 024 en une passe et tourne sur un CPU ou un GPU."
+   ],
+   [
+    {
+     "where": "site"
+    },
+    "ministral-3",
+    "Ministral 3 est conçu pour les appareils de terrain et les machines seules, en tailles de 3, 8 et 14 milliards de paramètres, et lit le texte et les images."
+   ],
+   [
+    {
+     "hw": "device"
+    },
+    "ministral-3",
+    "Ministral 3 est conçu pour les appareils de terrain et les machines seules ; la plus petite taille convient à un appareil sur le site, la plus grande à un poste de travail."
+   ],
+   [
+    {
+     "hw": "cpu"
+    },
+    "ministral-3",
+    "Sans GPU, commencez par la plus petite taille de Ministral 3, 3 milliards de paramètres, conçue pour une machine seule."
+   ],
+   [
+    {
+     "hw": "one",
+     "ctx": "long"
+    },
+    "nemochonk-nano",
+    "Mistral 5 Nano a une fenêtre de contexte de 1 million de jetons, et la fiche du fabricant indique un H100 ou un H200 en FP8."
+   ],
+   [
+    {
+     "hw": "one"
+    },
+    "mistral-small-4",
+    "Mistral Small 4 garde 6,5 milliards de paramètres actifs sur 119 milliards : il sert beaucoup de requêtes depuis un seul serveur, sous Apache 2.0."
+   ],
+   [
+    {
+     "hw": "node",
+     "ctx": "long"
+    },
+    "mistral-large-4",
+    "Mistral Large 4 est le modèle phare, avec une fenêtre de contexte de 1 million de jetons et plus de 160 langues."
+   ],
+   [
+    {
+     "hw": "node"
+    },
+    "mistral-medium-3-5",
+    "Mistral Medium 3.5 réunit instruction, raisonnement et code dans un seul jeu de poids dense, avec une fenêtre de contexte de 256 000 jetons."
+   ]
+  ],
+  "out_k": "Le modèle qui convient",
+  "open": "Ouvrir sa page Déployer",
+  "req": "Demander ce déploiement",
+  "start": "Deploy: ",
+  "noscript": "Le choix demande JavaScript. Chaque modèle Mistral que nous déployons figure sur la page Déployer.",
+  "next": [
+   [
+    "/ia-souveraine/",
+    "L'IA souveraine en France"
+   ],
+   [
+    "/deploy/",
+    "Tous les modèles que nous déployons"
+   ],
+   [
+    "/ia-souveraine/definition/",
+    "La définition, version 1.0"
+   ]
+  ]
  }
 }
