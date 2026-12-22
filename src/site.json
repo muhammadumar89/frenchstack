@@ -605,7 +605,7 @@
    "tier": "Frontier",
    "released": "29 October 2026",
    "what": "Mistral Large 4 is the flagship open weight model from Mistral AI in France, built for instruction, reasoning and agentic work. Its weights were published on 29 October 2026, and its maker says it was trained on European infrastructure.",
-   "size": "About 1.05 trillion parameters in total, 52 billion active, and a context window of 1 million tokens. It reads text and images and works in more than 160 languages.",
+   "size": "About 1.05 trillion parameters in total, 52 billion active, and a context window of 1 million tokens. It reads text and images and works in more than 160 languages. Its maker added three reasoning modes, low, medium and high, when it released the weights.",
    "licence": "Mistral Ecosystem Open Weight License. Read the licence in the repository you download; a business that sells model access as a service needs a separate licence from Mistral.",
    "hardware": "A model of this size runs on a server node with several data centre GPUs. We size the node with you against the build you choose.",
    "hw_short": "A server node with several data centre GPUs",
@@ -618,7 +618,8 @@
      "The weights"
     ]
    ],
-   "local": "Mistral Large 4 is a data centre model. For a laptop, a desktop or a small site server, Ministral 3 runs beside it on the same ontology."
+   "local": "Mistral Large 4 is a data centre model. For a laptop, a desktop or a small site server, Ministral 3 runs beside it on the same ontology.",
+   "read": "22 December 2026"
   },
   {
    "slug": "mistral-small-4",

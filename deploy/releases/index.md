@@ -10,7 +10,7 @@ Added Model Maker Maker's release Source
 
 20 December 2026 Mistral 5 Nano (NemoChonk Nano 95B, preview) Mistral AI 16 December 2026 (preview) Mistral's model card 
 
-17 December 2026 Mistral Large 4 Mistral AI 29 October 2026 Mistral's announcement 
+22 December 2026 Mistral Large 4 Mistral AI 29 October 2026 Mistral's announcement 
 
 17 December 2026 Mistral Small 4 Mistral AI March 2026 Mistral's model catalogue 
 

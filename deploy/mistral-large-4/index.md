@@ -16,13 +16,13 @@ Mistral AI. Origin: France.
 
 ### Size 
 
-About 1.05 trillion parameters in total, 52 billion active, and a context window of 1 million tokens. It reads text and images and works in more than 160 languages. 
+About 1.05 trillion parameters in total, 52 billion active, and a context window of 1 million tokens. It reads text and images and works in more than 160 languages. Its maker added three reasoning modes, low, medium and high, when it released the weights. 
 
 ### Licence 
 
 Mistral Ecosystem Open Weight License. Read the licence in the repository you download; a business that sells model access as a service needs a separate licence from Mistral. 
 
-Read on 17 December 2026: Mistral's announcement §02 Hardware 
+Read on 22 December 2026: Mistral's announcement §02 Hardware 
 
 ## What it runs on. 
 
