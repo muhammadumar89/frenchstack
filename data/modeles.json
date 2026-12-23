@@ -1,0 +1,76 @@
+{
+ "name": "French open weight models French Stack deploys",
+ "url": "https://frenchstack.ai/data/modeles.json",
+ "as_of": "2026-12-23",
+ "publisher": "French Stack",
+ "license": "CC BY 4.0",
+ "source": "each row is read from the maker's own page, linked in maker_page, on the date in facts_read",
+ "models": [
+  {
+   "name": "Mistral 5 Nano (NemoChonk Nano 95B, preview)",
+   "maker": "Mistral AI",
+   "origin": "France",
+   "released": "16 December 2026 (preview)",
+   "size": "95.2 billion parameters in total, 6.7 billion active for each token, and a context window of 1 million tokens, with reasoning effort set per request at low, high or max.",
+   "licence": "Mistral 5 Ecosystem Open Weight License, as stated on the model card.",
+   "maker_page": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "facts_read": "20 December 2026",
+   "deploy_page": "https://frenchstack.ai/deploy/nemochonk-nano/"
+  },
+  {
+   "name": "Mistral Large 4",
+   "maker": "Mistral AI",
+   "origin": "France",
+   "released": "29 October 2026",
+   "size": "About 1.05 trillion parameters in total, 52 billion active, and a context window of 1 million tokens. It reads text and images and works in more than 160 languages. Its maker added three reasoning modes, low, medium and high, when it released the weights.",
+   "licence": "Mistral Ecosystem Open Weight License. Read the licence in the repository you download; a business that sells model access as a service needs a separate licence from Mistral.",
+   "maker_page": "https://mistral.ai/news/mistral-large-4-oss/",
+   "facts_read": "22 December 2026",
+   "deploy_page": "https://frenchstack.ai/deploy/mistral-large-4/"
+  },
+  {
+   "name": "Mistral Small 4",
+   "maker": "Mistral AI",
+   "origin": "France",
+   "released": "March 2026",
+   "size": "119 billion parameters in total, 6.5 billion active. It reads text and images.",
+   "licence": "Apache 2.0.",
+   "maker_page": "https://mistral.ai/research/",
+   "facts_read": "17 December 2026",
+   "deploy_page": "https://frenchstack.ai/deploy/mistral-small-4/"
+  },
+  {
+   "name": "Mistral Medium 3.5",
+   "maker": "Mistral AI",
+   "origin": "France",
+   "released": "2026",
+   "size": "128 billion parameters, dense, with a context window of 256,000 tokens. It reads text and images, and reasoning effort is set per request.",
+   "licence": "A modified MIT licence, as Mistral states on the model card: open for commercial and non commercial use, with exceptions for companies with large revenue. Read it before deployment.",
+   "maker_page": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B",
+   "facts_read": "19 December 2026",
+   "deploy_page": "https://frenchstack.ai/deploy/mistral-medium-3-5/"
+  },
+  {
+   "name": "Ministral 3",
+   "maker": "Mistral AI",
+   "origin": "France",
+   "released": "December 2025",
+   "size": "Three sizes: 3 billion, 8 billion and 14 billion parameters. It reads text and images.",
+   "licence": "Apache 2.0.",
+   "maker_page": "https://mistral.ai/research/",
+   "facts_read": "17 December 2026",
+   "deploy_page": "https://frenchstack.ai/deploy/ministral-3/"
+  },
+  {
+   "name": "Timestral",
+   "maker": "Mistral AI",
+   "origin": "France",
+   "released": "October 2026",
+   "size": "Four sizes: 209 million, 123 million, 28 million and 5 million parameters. It reads up to 32,768 time steps and forecasts up to 1,024 in one pass.",
+   "licence": "A modified MIT licence, as Mistral states on the model card.",
+   "maker_page": "https://huggingface.co/mistralai/Timestral-209M",
+   "facts_read": "18 December 2026",
+   "deploy_page": "https://frenchstack.ai/deploy/timestral/"
+  }
+ ]
+}

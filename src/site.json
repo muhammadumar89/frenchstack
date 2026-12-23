@@ -1497,5 +1497,29 @@
     ]
    ]
   }
+ },
+ "data": {
+  "file": "modeles.json",
+  "name": "French open weight models French Stack deploys",
+  "as_of": "2026-12-23",
+  "llms": "every open weight model on French Stack's Deploy pages, with maker, origin, release date, size, licence, the maker's page, the date its facts were read and the deploy page",
+  "head": {
+   "en": [
+    "Model",
+    "Licence",
+    "Released",
+    "Maker's page"
+   ],
+   "fr": [
+    "Modèle",
+    "Licence",
+    "Sortie",
+    "Page du fabricant"
+   ]
+  },
+  "note": {
+   "en": "Every model we deploy, read from its maker's own page. As of 23 December 2026. Free to reuse under CC BY 4.0. The same register, machine readable:",
+   "fr": "Chaque modèle que nous déployons, lu sur la page de son fabricant. À jour au 23 décembre 2026. Libre de réutilisation sous CC BY 4.0. Le même registre, lisible par machine :"
+  }
  }
 }

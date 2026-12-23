@@ -42,7 +42,23 @@ Quelques documents à la fois Des dossiers entiers, des contrats ou du code en u
 
 Dans votre salle serveurs ou votre centre de données en France Sur le site même, à côté des équipements Demander ce déploiement Ouvrir sa page Déployer 
 
-Le choix demande JavaScript. Chaque modèle Mistral que nous déployons figure sur la page Déployer. L'IA souveraine en France Tous les modèles que nous déployons La définition, version 1.0 
+Le choix demande JavaScript. Chaque modèle Mistral que nous déployons figure sur la page Déployer. 
+
+Modèle Licence Sortie Page du fabricant 
+
+Mistral 5 Nano (NemoChonk Nano 95B, preview) Mistral 5 Ecosystem Open Weight License, as stated on the model card 16 December 2026 (preview) Mistral's model card 
+
+Mistral Large 4 Mistral Ecosystem Open Weight License 29 October 2026 Mistral's announcement 
+
+Mistral Small 4 Apache 2.0 March 2026 Mistral's model catalogue 
+
+Mistral Medium 3.5 A modified MIT licence, as Mistral states on the model card: open for commercial and non commercial use, with exceptions for companies with large revenue 2026 Mistral Medium 3.5 model card 
+
+Ministral 3 Apache 2.0 December 2025 Mistral's model catalogue 
+
+Timestral A modified MIT licence, as Mistral states on the model card October 2026 Timestral 209M model card 
+
+Chaque modèle que nous déployons, lu sur la page de son fabricant. À jour au 23 décembre 2026. Libre de réutilisation sous CC BY 4.0. Le même registre, lisible par machine : JSON L'IA souveraine en France Tous les modèles que nous déployons La définition, version 1.0 
 
 Commencer ici 
 
