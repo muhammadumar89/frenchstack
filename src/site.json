@@ -1521,5 +1521,9 @@
    "en": "Every model we deploy, read from its maker's own page. As of 23 December 2026. Free to reuse under CC BY 4.0. The same register, machine readable:",
    "fr": "Chaque modèle que nous déployons, lu sur la page de son fabricant. À jour au 23 décembre 2026. Libre de réutilisation sous CC BY 4.0. Le même registre, lisible par machine :"
   }
+ },
+ "feed": {
+  "title": "French Stack: models we deploy",
+  "subtitle": "One entry each time French Stack adds or refreshes an open weight model on /deploy/, Mistral first, with the maker's release date and licence."
  }
 }

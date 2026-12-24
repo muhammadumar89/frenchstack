@@ -53,6 +53,10 @@ Yes. French Stack is the French AI Stack: the platforms a French organisation ho
 
 - [French open weight models French Stack deploys (JSON)](https://frenchstack.ai/data/modeles.json): every open weight model on French Stack's Deploy pages, with maker, origin, release date, size, licence, the maker's page, the date its facts were read and the deploy page
 
+## Feed
+
+- [French Stack: models we deploy (Atom)](https://frenchstack.ai/deploy/releases/feed.xml): One entry each time French Stack adds or refreshes an open weight model on /deploy/, Mistral first, with the maker's release date and licence.
+
 ## Contact
 
 - [Talk to us](https://frenchstack.ai/contact/)
