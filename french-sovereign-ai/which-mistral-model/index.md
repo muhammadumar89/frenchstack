@@ -54,7 +54,7 @@ Mistral Small 4 Apache 2.0 March 2026 Mistral's model catalogue
 
 Mistral Medium 3.5 A modified MIT licence, as Mistral states on the model card: open for commercial and non commercial use, with exceptions for companies with large revenue 2026 Mistral Medium 3.5 model card 
 
-Ministral 3 Apache 2.0 December 2025 Mistral's model catalogue 
+Ministral 3 Apache 2.0 December 2025 Mistral's model card 
 
 Timestral A modified MIT licence, as Mistral states on the model card October 2026 Timestral 209M model card 
 

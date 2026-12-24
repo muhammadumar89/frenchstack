@@ -22,7 +22,7 @@ Three sizes: 3 billion, 8 billion and 14 billion parameters. It reads text and i
 
 Apache 2.0. 
 
-Read on 17 December 2026: Mistral's model catalogue §02 Hardware 
+Read on 24 December 2026: Mistral's model card §02 Hardware 
 
 ## What it runs on. 
 

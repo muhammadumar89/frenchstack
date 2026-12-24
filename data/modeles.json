@@ -57,8 +57,8 @@
    "released": "December 2025",
    "size": "Three sizes: 3 billion, 8 billion and 14 billion parameters. It reads text and images.",
    "licence": "Apache 2.0.",
-   "maker_page": "https://mistral.ai/research/",
-   "facts_read": "17 December 2026",
+   "maker_page": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512",
+   "facts_read": "24 December 2026",
    "deploy_page": "https://frenchstack.ai/deploy/ministral-3/"
   },
   {

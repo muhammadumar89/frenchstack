@@ -680,8 +680,8 @@
    "licence": "Apache 2.0.",
    "hardware": "Built for edge devices and single machines. The smallest size suits a device at the site; the largest suits a workstation.",
    "hw_short": "One machine at the site",
-   "src": "https://mistral.ai/research/",
-   "src_label": "Mistral's model catalogue",
+   "src": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512",
+   "src_label": "Mistral's model card",
    "cost": [
     [
      "The weights are free of charge under Apache 2.0.",
@@ -689,7 +689,8 @@
      "The weights"
     ]
    ],
-   "local": "Ministral 3 is the local track: one machine, no cloud, no network path out."
+   "local": "Ministral 3 is the local track: one machine, no cloud, no network path out.",
+   "read": "24 December 2026"
   },
   {
    "slug": "timestral",

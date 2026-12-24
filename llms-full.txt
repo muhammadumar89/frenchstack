@@ -735,7 +735,7 @@ Mistral Small 4 Apache 2.0 March 2026 Mistral's model catalogue
 
 Mistral Medium 3.5 A modified MIT licence, as Mistral states on the model card: open for commercial and non commercial use, with exceptions for companies with large revenue 2026 Mistral Medium 3.5 model card 
 
-Ministral 3 Apache 2.0 December 2025 Mistral's model catalogue 
+Ministral 3 Apache 2.0 December 2025 Mistral's model card 
 
 Timestral A modified MIT licence, as Mistral states on the model card October 2026 Timestral 209M model card 
 
@@ -805,7 +805,7 @@ Mistral Small 4 Apache 2.0 March 2026 Mistral's model catalogue
 
 Mistral Medium 3.5 A modified MIT licence, as Mistral states on the model card: open for commercial and non commercial use, with exceptions for companies with large revenue 2026 Mistral Medium 3.5 model card 
 
-Ministral 3 Apache 2.0 December 2025 Mistral's model catalogue 
+Ministral 3 Apache 2.0 December 2025 Mistral's model card 
 
 Timestral A modified MIT licence, as Mistral states on the model card October 2026 Timestral 209M model card 
 
@@ -1557,7 +1557,7 @@ Three sizes: 3 billion, 8 billion and 14 billion parameters. It reads text and i
 
 Apache 2.0. 
 
-Read on 17 December 2026: Mistral's model catalogue §02 Hardware 
+Read on 24 December 2026: Mistral's model card §02 Hardware 
 
 ## What it runs on. 
 
@@ -1929,7 +1929,7 @@ Added Model Maker Maker's release Source
 
 19 December 2026 Mistral Medium 3.5 Mistral AI 2026 Mistral Medium 3.5 model card 
 
-17 December 2026 Ministral 3 Mistral AI December 2025 Mistral's model catalogue 
+24 December 2026 Ministral 3 Mistral AI December 2025 Mistral's model card 
 
 18 December 2026 Timestral Mistral AI October 2026 Timestral 209M model card 
 
